@@ -1,6 +1,6 @@
 ### Inception
 * [Contrato](home)
-* [Reuniones](Reuniones-Semana-1)
+* [Reuniones](Reuniones-Inception)
 * [Backlog]()
 ------------------
 ### Sprint 1
