@@ -5,10 +5,10 @@
 
 | Nombres | Emails | Usuario Github|
 |---------|--------|---------------|
-|Sergio Arturo Pérez Rincón |[sa.perezr12@uniandes.edu.co](mailto:sa.perezr12@uniandes.edu.co)|
+|Sergio Arturo Pérez Rincón |[sa.perezr12@uniandes.edu.co](mailto:sa.perezr12@uniandes.edu.co)|saperezr|
 |Manuel Guillermo Sánchez Ballen| [mg.sanchezb1@uniandes.edu.co](mailto:mg.sanchezb1@uniandes.edu.co)|
 |Héctor Oswaldo Franco Másmela|[h.franco@uniandes.edu.co](mailto:h.franco@uniandes.edu.co)|  
-|Juan Nicolás Malagón Navarro| [jn.malagon@uniandes.edu.co](mailto:jn.malagon@uniandes.edu.co)  |
+|Juan Nicolás Malagón Navarro| [jn.malagon@uniandes.edu.co](mailto:jn.malagon@uniandes.edu.co)  |jmalagonn|
 
 ### Acuerdos 
 
