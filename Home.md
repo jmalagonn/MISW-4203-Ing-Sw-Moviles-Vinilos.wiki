@@ -1,4 +1,4 @@
-## Contrato de Trabajo Aplicaciones Móviles  
+## Contrato de Trabajo Aplicaciones Móviles.
 
 ### Integrantes: 
 
@@ -7,7 +7,7 @@
 |---------|--------|---------------|
 |Sergio Arturo Pérez Rincón |[sa.perezr12@uniandes.edu.co](mailto:sa.perezr12@uniandes.edu.co)|saperezr|
 |Manuel Guillermo Sánchez Ballen| [mg.sanchezb1@uniandes.edu.co](mailto:mg.sanchezb1@uniandes.edu.co)|
-|Héctor Oswaldo Franco Másmela|[h.franco@uniandes.edu.co](mailto:h.franco@uniandes.edu.co)|  
+|Héctor Oswaldo Franco Másmela|[h.franco@uniandes.edu.co](mailto:h.franco@uniandes.edu.co)| HectorFranco-MISO | 
 |Juan Nicolás Malagón Navarro| [jn.malagon@uniandes.edu.co](mailto:jn.malagon@uniandes.edu.co)  |jmalagonn|
 
 ### Acuerdos 
@@ -16,7 +16,7 @@
 
 * Informar con al menos 2 horas de anterioridad si no se puede participar en alguna reunión y proponer un nuevo horario. 
 
-* Mantener actualizado el estado de las tareas en el tablero correspondiente, para que todo el equipo este al tanto de las tareas en curso y finalizadas, así mismo para agilizar reuniones de trabajo 
+* Mantener actualizado el estado de las tareas en el tablero correspondiente, para que todo el equipo este al tanto de las tareas en curso y finalizadas, así mismo para agilizar reuniones de trabajo.
 
 * Asistir a todas las reuniones sincrónicas de los lunes 
 
