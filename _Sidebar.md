@@ -1,7 +1,7 @@
 ### Inception
 * [Contrato de equipo](home)
 * [Reuniones](Reuniones-Inception)
-* [Product Backlog](Product-Backlog)
+* [Backlog](Product-Backlog)
 ------------------
 ### Sprint 1
 
