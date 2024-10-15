@@ -1,9 +1,9 @@
 # Listado Product Backlog
 
-ID | Nombre | Resumen | PHU | Realiza | Revisa
--- | -- | -- | -- | -- | --
-[HU01](HU01) | Consultar catálogo de álbumes | `Como` usuario visitante `quiero` navegar el catalogo de los álbumes `para` escoger los que mas me interesan | 8 | [Sergio Pérez](https://github.com/saperezr) | [Nicolás Malagón](https://github.com/jmalagonn)
-[HU02](HU02) | Consultar la información detallada de un álbum | `Como` usuario visitante `quiero` ver el detalle de un álbum `para` ampliar la información sobre él | 5 | [Sergio Pérez](https://github.com/saperezr) | [Hector Franco](https://github.com/HectorFranco-MISO)
+ID | Nombre | Resumen | PHU | Realiza | Revisa | Tareas |
+-- | -- | -- | -- | -- | -- | -- |
+[HU01](HU01) | Consultar catálogo de álbumes | `Como` usuario visitante `quiero` navegar el catalogo de los álbumes `para` escoger los que mas me interesan | 8 | [Sergio Pérez](https://github.com/saperezr) | [Nicolás Malagón](https://github.com/jmalagonn) | [HU01](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+-+HU01%22+sort%3Acreated-asc)
+[HU02](HU02) | Consultar la información detallada de un álbum | `Como` usuario visitante `quiero` ver el detalle de un álbum `para` ampliar la información sobre él | 5 | [Sergio Pérez](https://github.com/saperezr) | [Hector Franco](https://github.com/HectorFranco-MISO) | [HU02](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+-+HU01%22+sort%3Acreated-asc)
 [HU03](HU03) | Consultar el listado de artistas | `Como` usuario visitante `quiero` ver el listado de artistas `para` escoger lo que mas me interesan | 5 | [Nicolás Malagón](https://github.com/jmalagonn) | [Manuel Sanchez](https://github.com/ManuelGuillermoSanchez)
 [HU04](HU04) | Consultar la información detallada de un artista | `Como` usuario visitante `quiero` ver el detalle de un artista `para` ampliar la información sobre él | 3 | [Nicolás Malagón](https://github.com/jmalagonn) | [Sergio Pérez](https://github.com/saperezr)
 [HU05](HU05) | Consultar listado de coleccionistas | `Como` usuario visitante `quiero` consultar el listado de coleccionistas `para` seleccionar el que más me interese | 3 | [Hector Franco](https://github.com/HectorFranco-MISO) | [Nicolás Malagón](https://github.com/jmalagonn)
