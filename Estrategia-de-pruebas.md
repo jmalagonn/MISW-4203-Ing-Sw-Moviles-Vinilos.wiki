@@ -1,1 +1,51 @@
-Estrategia de pruebas
+# Aplicacion bajo pruebas
+1. Nombre de la aplicación: Vinilos App
+2. Version: 1.0.0
+3. Descripción: Esta es una aplicación destinada a los amantes de la música, en ella los usuarios de dispositivos móviles Android podrán consultar sus Artistas, Álbumes e incluso los coleccionistas de música que prefiera. Es el lugar ideal para conocer y obtener información de calidad frente a la música en general.
+
+## Funcionalidades core:
+1. Módulo Albumes: 
+- Consultar el catálogo de álbumes
+- Consultar la información detallada de un álbum
+- Crear álbumes
+- Asociar canciones a un álbum
+2. Módulo de artistas:
+- Consultar el catálogo de artistas
+- Consultar la información detallada de un artista
+3. Módulo de coleccionistas:
+- Consultar el catálogo de coleccionistas
+- Consultar la información detallada de un coleccionista
+
+## Arquitectura
+
+[Arquitectura de la solución](Arquitectura)
+
+# Contexto de la estrategia de pruebas
+
+## Objetivos
+
+A continuación se mencionan los objetivos acordados por el equipo para alcanzar unas pruebas de funcionamiento satisfactorias en la aplicación
+1. Alcanzar una cobertura del 100% en los escenarios E2E manuales de las historias implementadas en cada sprint
+2. Implementar pruebas automatizadas que verifiquen y validen el funcionamiento de las funcionalidades implementadas de las 8 historias de usuario que se desarrollaran a lo largo de los 3 sprints
+3. Identificar, por medio de las pruebas realizadas, errores y fallos en la aplicación de forma temprana, con el fin de que estos puedan ser corregidos antes de llegar al usuario final
+4. Abarcar el máximo de casos de prueba posibles en cuanto al funcionamiento en general de la aplicación y en cada una de las HU trabajadas para garantizar que con cada nueva implementación, las funcionalidades existentes continuen trabajando de forma correcta
+5. Realizar pruebas de regresión sobre la aplicación para validar el funcionamiento correcto de la misma
+
+## Duración de la iteración de pruebas
+
+La duración de la iteración de pruebas esta ligada a la iteración de desarrollo, es decir, cada Sprint incluye tanto el desarrollo como la implementación y ejecución de las pruebas correspondientes a las historias de usuario trabajadas en dicha iteración.
+
+## Presuspuesto de pruebas
+
+1. Recursos humanos
+Cuatro ingeniero de software estarán encargados tanto del desarrollo de las 8HU durante el sprint, como de la implementación de las pruebas automatizadas como de las pruebas E2E manuales
+
+2. Recursos computacionales
+- Librerias y APIs enfocadas en pruebas automatizadas sobre aplicaciones móviles para dispositivos Android
+- CPU con al menos 8Gb de memoria RAM, procesadores Core i5 o simulares para garantizar la ejecución de la aplicación bajo pruebas
+
+3. Recursos económicos para la contratación de servicios/personal
+Los ingenieros encargados de trabajar en las pruebas de la aplicación estan igualmente encargados de aportar los recursos económicos necesarios para la ejección exisosa de las pruebas a realizar sobre la aplicación. Lo anterios no quiere decir que se vayan a generar gastos o cobros, sino que en caso de que se den, son los ingenieros los que proveeran los recursos.
+
+## TNT (Técnicas, Niveles y Tipos) de pruebas
+
