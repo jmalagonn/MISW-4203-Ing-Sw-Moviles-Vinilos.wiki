@@ -16,7 +16,7 @@
 
 # Estrategia de pruebas
 
-- [Estrategia de pruebas](estrategia-pruebas)
+- [Estrategia de pruebas](estrategia-de-pruebas)
 
 # Acuerdos 
 
