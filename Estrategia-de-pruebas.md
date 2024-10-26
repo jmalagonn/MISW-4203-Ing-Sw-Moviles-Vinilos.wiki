@@ -49,3 +49,6 @@ Los ingenieros encargados de trabajar en las pruebas de la aplicación estan igu
 
 ## TNT (Técnicas, Niveles y Tipos) de pruebas
 
+|Nivel|Tipo|Técnica|Objetivo|
+|-----|----|-------|--------|
+|Sistema|Funcional|Diseñar el flujo necesario para la verificación y validación del funcionamiento de la HU01 (Consultar catálogo de albumes)|
