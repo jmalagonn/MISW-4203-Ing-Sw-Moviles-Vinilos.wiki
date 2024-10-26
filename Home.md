@@ -1,6 +1,6 @@
-## Contrato de Trabajo Aplicaciones Móviles.
+# Contrato de Trabajo Aplicaciones Móviles.
 
-### Integrantes: 
+# Integrantes: 
 
 
 | Nombres | Emails | Usuario Github|
@@ -10,7 +10,15 @@
 |Héctor Oswaldo Franco Másmela|[h.franco@uniandes.edu.co](mailto:h.franco@uniandes.edu.co)| HectorFranco-MISO | 
 |Juan Nicolás Malagón Navarro| [jn.malagon@uniandes.edu.co](mailto:jn.malagon@uniandes.edu.co)  |jmalagonn|
 
-### Acuerdos 
+# Arquitectura de la solución
+
+- [Arquitectura de la solución](Arquitectura)
+
+# Estrategia de pruebas
+
+- [Estrategia de pruebas](estrategia-pruebas)
+
+# Acuerdos 
 
 * Realizar revisiones de los entregables contra las rubricas definidas en el curso antes de la entrega. 
 
@@ -24,7 +32,7 @@
 
 * Garantizar al menos un aprobado en las revisiones de los “pull requests” antes de realizar el “merge” a la rama de desarrollo 
 
-### Metodología de trabajo 
+# Metodología de trabajo 
 
 * Frecuencia de reuniones:
 
