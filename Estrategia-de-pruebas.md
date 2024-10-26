@@ -51,4 +51,12 @@ Los ingenieros encargados de trabajar en las pruebas de la aplicación estan igu
 
 |Nivel|Tipo|Técnica|Objetivo|
 |-----|----|-------|--------|
-|Sistema|Funcional|Diseñar el flujo necesario para la verificación y validación del funcionamiento de la HU01 (Consultar catálogo de albumes)|
+|Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU01 (Consultar catálogo de albumes)|1,3
+|Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU02 (Consultar detalle de albume)|1,3
+|Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU03 (Consultar listado de artistas)|1,3
+|Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU04 (Consultar detalle de artista)|1,3
+|Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU05 (Consultar listado de colecccionista)|1,3
+|Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU06 (Consultar detalle de coleccionista)|1,3
+|Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU07 (Crear album)|1,3
+|Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU08 (Asociar canciones a un album)|1,3
+|Sistema|Funcional|Implementar las clases y métodos para realizar las pruebas automatizadas sobre la aplicación móvil desarrollada |2,3
