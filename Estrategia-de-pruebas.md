@@ -60,3 +60,21 @@ Los ingenieros encargados de trabajar en las pruebas de la aplicación estan igu
 |Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU07 (Crear album)|1,3
 |Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU08 (Asociar canciones a un album)|1,3
 |Sistema|Funcional|Implementar las clases y métodos para realizar las pruebas automatizadas sobre la aplicación móvil desarrollada |2,3
+|Sistema|Funcional|Implementar pruebas manuales de regresión sobre la aplicación en su funcionamiento general |4,5
+
+## Distribución de esfuerzo
+
+Cada uno de los cuatro ingenieros tiene 2 de las historias de usuario que se realizarán a lo largo de los 3 sprints de desarrollo, durante ese tiempo cada ingeniero estará encargado de velar por que las pruebas tanto E2E manuales, como las automatoizadas se realicen probando los criterios de aceptación de la historia de usuario que tiene asignada
+
+## Horas de ejecución
+
+|Horas|Descrición de actividad
+|-----|--------------------------------------------------------
+|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU01
+|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU02
+|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU03
+|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU04
+|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU05
+|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU06
+|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU07
+|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU08
