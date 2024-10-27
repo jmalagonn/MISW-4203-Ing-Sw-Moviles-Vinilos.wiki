@@ -70,11 +70,11 @@ Cada uno de los cuatro ingenieros tiene 2 de las historias de usuario que se rea
 
 |Horas|Descrición de actividad
 |-----|--------------------------------------------------------
-|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU01
-|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU02
-|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU03
-|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU04
-|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU05
-|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU06
-|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU07
-|--4--|Implementación de pruebas E2E y pruebas automatizadas para la HU08
+|  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU01
+|  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU02
+|  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU03
+|  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU04
+|  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU05
+|  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU06
+|  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU07
+|  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU08
