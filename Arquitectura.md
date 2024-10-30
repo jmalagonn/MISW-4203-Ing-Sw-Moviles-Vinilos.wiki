@@ -50,6 +50,12 @@ La estructura de archivos implementada en el proyecto es de la siguiente forma:
 
 Este componente está encargado de presentar los albumes provistor por el API Rest, a continuación se presenta su modelo de clases:
 
+![image](https://github.com/user-attachments/assets/f50b8000-0cb8-4f76-b0ae-50f176354cc8)
+
+## Diagrama de paquetes y componentes
+![image](https://github.com/user-attachments/assets/b635262b-b981-473e-ac18-93c67604de49)
+
+
 # Diagrama de navegación
 
 A continuación se presenta la navegación interactiva de la aplicación: [Navegación interactiva](https://www.figma.com/proto/9l7a6MWyurYbWfM45iHVvX/MISO---Wireframe-Vinilos?node-id=605-4422&node-type=canvas&t=veQqS1uGXpGFL6bc-0&scaling=min-zoom&content-scaling=fixed&page-id=55%3A104&starting-point-node-id=605%3A4422)
