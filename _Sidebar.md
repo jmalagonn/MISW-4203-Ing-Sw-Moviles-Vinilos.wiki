@@ -8,7 +8,7 @@
 ### Sprint 1
 * [Arquitectura](arquitectura)
 * [Estrategia de pruebas](Estrategia-de-pruebas)
-* [Pruebas Manuales](Resultados-Estrategia-de-Pruebas-Sprint-1)
+* [Resultados Estrategia de Pruebas](Resultados-Estrategia-de-Pruebas-Sprint-1)
 * [Tareas HU01](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU01%22+sort%3Acreated-asc)
 * [Tareas HU02](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU02%22+sort%3Acreated-asc)
 ------------------
