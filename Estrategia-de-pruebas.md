@@ -24,18 +24,18 @@
 
 ## Objetivos
 
-A continuación se mencionan los objetivos acordados por el equipo para alcanzar unas pruebas de funcionamiento satisfactorias en la aplicación
+A continuación, se mencionan los objetivos acordados por el equipo para alcanzar unas pruebas de funcionamiento satisfactorias en la aplicación
 1. Alcanzar una cobertura del 100% en los escenarios E2E manuales de las historias implementadas en cada sprint
 2. Implementar pruebas automatizadas que verifiquen y validen el funcionamiento de las funcionalidades implementadas de las 8 historias de usuario que se desarrollaran a lo largo de los 3 sprints
 3. Identificar, por medio de las pruebas realizadas, errores y fallos en la aplicación de forma temprana, con el fin de que estos puedan ser corregidos antes de llegar al usuario final
-4. Abarcar el máximo de casos de prueba posibles en cuanto al funcionamiento en general de la aplicación y en cada una de las HU trabajadas para garantizar que con cada nueva implementación, las funcionalidades existentes continuen trabajando de forma correcta
+4. Abarcar el máximo de casos de prueba posibles en cuanto al funcionamiento en general de la aplicación y en cada una de las HU trabajadas para garantizar que, con cada nueva implementación, las funcionalidades existentes continúen trabajando de forma correcta
 5. Realizar pruebas de regresión sobre la aplicación para validar el funcionamiento correcto de la misma
 
 ## Duración de la iteración de pruebas
 
-La duración de la iteración de pruebas esta ligada a la iteración de desarrollo, es decir, cada Sprint incluye tanto el desarrollo como la implementación y ejecución de las pruebas correspondientes a las historias de usuario trabajadas en dicha iteración.
+La duración de la iteración de pruebas está ligada a la iteración de desarrollo, es decir, cada Sprint incluye tanto el desarrollo como la implementación y ejecución de las pruebas correspondientes a las historias de usuario trabajadas en dicha iteración.
 
-## Presuspuesto de pruebas
+## Presupuesto de pruebas
 
 1. Recursos humanos
 Cuatro ingeniero de software estarán encargados tanto del desarrollo de las 8HU durante el sprint, como de la implementación de las pruebas automatizadas como de las pruebas E2E manuales
@@ -45,7 +45,7 @@ Cuatro ingeniero de software estarán encargados tanto del desarrollo de las 8HU
 - CPU con al menos 8Gb de memoria RAM, procesadores Core i5 o simulares para garantizar la ejecución de la aplicación bajo pruebas
 
 3. Recursos económicos para la contratación de servicios/personal
-Los ingenieros encargados de trabajar en las pruebas de la aplicación estan igualmente encargados de aportar los recursos económicos necesarios para la ejección exisosa de las pruebas a realizar sobre la aplicación. Lo anterios no quiere decir que se vayan a generar gastos o cobros, sino que en caso de que se den, son los ingenieros los que proveeran los recursos.
+Los ingenieros encargados de trabajar en las pruebas de la aplicación están igualmente encargados de aportar los recursos económicos necesarios para la ejecución exitosa de las pruebas a realizar sobre la aplicación. Lo anterior no quiere decir que se vayan a generar gastos o cobros, sino que en caso de que se den, son los ingenieros los que proveerán los recursos.
 
 ## TNT (Técnicas, Niveles y Tipos) de pruebas
 
@@ -57,18 +57,18 @@ Los ingenieros encargados de trabajar en las pruebas de la aplicación estan igu
 |Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU04 (Consultar detalle de artista)|1,3
 |Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU05 (Consultar listado de colecccionista)|1,3
 |Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU06 (Consultar detalle de coleccionista)|1,3
-|Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU07 (Crear album)|1,3
+|Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU07 (Crear álbum)|1,3
 |Sistema|Funcional|Diseñar e implementar el flujo necesario para la verificación y validación del funcionamiento de la HU08 (Asociar canciones a un album)|1,3
 |Sistema|Funcional|Implementar las clases y métodos para realizar las pruebas automatizadas sobre la aplicación móvil desarrollada |2,3
 |Sistema|Funcional|Implementar pruebas manuales de regresión sobre la aplicación en su funcionamiento general |4,5
 
 ## Distribución de esfuerzo
 
-Cada uno de los cuatro ingenieros tiene 2 de las historias de usuario que se realizarán a lo largo de los 3 sprints de desarrollo, durante ese tiempo cada ingeniero estará encargado de velar por que las pruebas tanto E2E manuales, como las automatoizadas se realicen probando los criterios de aceptación de la historia de usuario que tiene asignada
+Cada uno de los cuatro ingenieros tiene 2 de las historias de usuario que se realizarán a lo largo de los 3 sprints de desarrollo, durante ese tiempo cada ingeniero estará encargado de velar por que las pruebas tanto E2E manuales, como las automatizadas se realicen probando los criterios de aceptación de la historia de usuario que tiene asignada
 
 ## Horas de ejecución
 
-|Horas|Descrición de actividad
+|Horas|Descripción de actividad
 |-----|--------------------------------------------------------
 |  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU01
 |  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU02
