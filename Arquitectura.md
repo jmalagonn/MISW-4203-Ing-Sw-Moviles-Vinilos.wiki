@@ -8,7 +8,39 @@ En el presente proyecto se presenta una aplicación móvil para dispositivos And
 - IDE: Android Studio
 - Pruebas: Espresso
 
+# Patrones de diseño
+Para el desarrollo de la aplicación se utilizará el patrón de diseño **MVVM **con el cual es posible desacoplar los distintos módulos de la aplicación de acuerdo con su responsabilidad específica. De esta dorma se puede obtener la logica de negocio, la lógica de presentación y la interfaz de usuario separadas, esto favorece atributos como la mantenibilidad, la escalabilidad y pruebas en la aplicación. A grandes rasgoz, los componentes implementados con el patrón de diseño de arquitectura MVVM son:
+- **Modelo**: tambien llamado capa de datos, es el eesponsable de manejar la lógica de negocio y la fuente de datos en la aplicación.
+- **Vista**: capa de presentación, es responsable de mostrar al usuario la aplicación en sí junto con los datos ya previamente tratados, además también captura las interacciones que este realiza.
+- **VistaModelo**: capa intermedia, es el encargado de realizar la conexión entre vista y modelo, gestiona el estado de la vista de acuerdo con la lógica realizada en la capa modelo.
+
+Además de este patron, en la capa modelo se implemetará el patrón **repositorio**, por medio de este se busca obtener un nivel de abstracción adicional entre el la VistaModelo y el Modelo para que de esta forma se pueda gestionar de una mejor forma el acceso a los datos que tiene la capa VistaModelo. En primera instancia los datos serán provenientes siempre del servicio API REST que la aplicación móvil consume, pero conforme se avance en la implementación de las HUs, se implementarán también servicios de acceso a datos en caché gestionados desde la capa repositorio.
+
+![image](https://github.com/user-attachments/assets/57da6ab2-6306-4274-9a57-97255e1bb848)
+
 # Estructura de archivos y componentes
+
+La estructura de archivos implementada en el proyecto es de la siguiente forma:
+
+```
+/MISW-4203-Ing-Sw-Moviles_Vinilos
+└──/src
+   └──/main
+      └──/proyectovinilos
+         └──/models
+         └──/network
+         └──/ui
+         └──/viemodels
+      └──/res
+         └──/drawable
+         └──/font
+         └──/layout
+         └──/menu
+         └──/navigation
+         └──/values
+         └──/xml
+         └──/...         
+```
 
 # Diagrama de navegación
 
