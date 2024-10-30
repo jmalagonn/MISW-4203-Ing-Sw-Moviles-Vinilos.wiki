@@ -7,6 +7,8 @@ En el presente proyecto se presenta una aplicación móvil para dispositivos And
 - Android SDK
 - IDE: Android Studio
 - Pruebas: Espresso
+- Material
+- Volley
 
 # Patrones de diseño
 Para el desarrollo de la aplicación se utilizará el patrón de diseño **MVVM **con el cual es posible desacoplar los distintos módulos de la aplicación de acuerdo con su responsabilidad específica. De esta dorma se puede obtener la logica de negocio, la lógica de presentación y la interfaz de usuario separadas, esto favorece atributos como la mantenibilidad, la escalabilidad y pruebas en la aplicación. A grandes rasgoz, los componentes implementados con el patrón de diseño de arquitectura MVVM son:
@@ -45,3 +47,22 @@ La estructura de archivos implementada en el proyecto es de la siguiente forma:
 # Diagrama de navegación
 
 A continuación se presenta la navegación interactiva de la aplicación: [Navegación interactiva](https://www.figma.com/proto/9l7a6MWyurYbWfM45iHVvX/MISO---Wireframe-Vinilos?node-id=605-4422&node-type=canvas&t=veQqS1uGXpGFL6bc-0&scaling=min-zoom&content-scaling=fixed&page-id=55%3A104&starting-point-node-id=605%3A4422)
+
+# Librerias y dependencias
+
+Para el desarrollo del proyecto se utilizan diferentes librerias y depencencias las cuales soportan funcionalidades core como:
+- Core de Android y Kotlin
+- Comunicacíon HTTP
+- Navegación
+- Maquetación de componentes visuales
+- Testing
+- entre otros.
+
+Algunas de estas librerías son:
+- Google Material
+- Volley
+- Espresso
+
+# Estrategia de pruebas
+
+La estrategia de pruebas se presenta en el siguiente enlace: [Estrategia de pruebas](Estrategia-de-pruebas)
