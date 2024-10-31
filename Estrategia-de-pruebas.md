@@ -68,6 +68,8 @@ Cada uno de los cuatro ingenieros tiene 2 de las historias de usuario que se rea
 
 ## Horas de ejecución
 
+A continuación se presenta un esquema general de esfuerzo para la implementación de las pruebas E2E y automatizadas para cada HU
+
 |Horas|Descripción de actividad
 |-----|--------------------------------------------------------
 |  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU01
@@ -78,3 +80,13 @@ Cada uno de los cuatro ingenieros tiene 2 de las historias de usuario que se rea
 |  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU06
 |  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU07
 |  4  |Implementación de pruebas E2E y pruebas automatizadas para la HU08
+
+Con respecto al Sprint 1, en el cual se trabajarán las historias de usuario HU01 y HU02 la ditribución detallada es la siguiente:
+
+|HU|Actividades
+|--|-------------
+|[HU01](HU01)||
+ 
+## Resultados
+
+
