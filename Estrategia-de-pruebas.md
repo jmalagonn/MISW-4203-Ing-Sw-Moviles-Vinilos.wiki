@@ -83,9 +83,14 @@ A continuación se presenta un esquema general de esfuerzo para la implementaci�
 
 Con respecto al Sprint 1, en el cual se trabajarán las historias de usuario HU01 y HU02 la ditribución detallada es la siguiente:
 
-|HU|Actividades
-|--|-------------
-|[HU01](HU01)||
+|HU|Actividades|Horas
+|--|-----------|------
+|[HU01](HU01)|Prueba de verificación y validación manual en la cual se evidencia que al acceder a la sección de albumes la lista correspondiente es mostrada en una grilla de 3 columnas|1
+||Implementación de los escenarios necesarios para la verificación y validación atuomatizada por medio de Esperesso, además incluyendo cada uno de los criterios de aceptación definidos en la HU|2
+||Validación de resultados y, de ser necesario se corregirán los casos fallidos para garantizar la completitud de la HU|1
+|[HU02](HU02)|Prueba de verificación y validación manual en la cual se evidencia que al acceder a la sección de albumes y luego a un album en especifico, el detalle del mismo se muestra en le pantalla|1
+||Implementación de los escenarios necesarios para la verificación y validación atuomatizada por medio de Esperesso, además incluyendo cada uno de los criterios de aceptación definidos en la HU|2
+||Validación de resultados y, de ser necesario se corregirán los casos fallidos para garantizar la completitud de la HU|1
  
 ## Resultados
 
