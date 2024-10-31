@@ -91,7 +91,18 @@ Con respecto al Sprint 1, en el cual se trabajarán las historias de usuario HU0
 |[HU02](HU02)|Prueba de verificación y validación manual en la cual se evidencia que al acceder a la sección de albumes y luego a un album en especifico, el detalle del mismo se muestra en le pantalla|1
 ||Implementación de los escenarios necesarios para la verificación y validación atuomatizada por medio de Esperesso, además incluyendo cada uno de los criterios de aceptación definidos en la HU|2
 ||Validación de resultados y, de ser necesario se corregirán los casos fallidos para garantizar la completitud de la HU|1
+
+## Linea de tiempo Sprint 1
+
+![image](https://github.com/user-attachments/assets/a3ecd04a-5d4e-4b24-acfb-d4d0d2998bb4)
  
 ## Resultados
+
+|HU|Resultados obtenidos
+|--|--------------------------------------------------------
+|[HU01](HU01)|En cuanto a las pruebas manuales, se logró obtener la lista de albumes desde la API Rest para ser fianlemnte mostrada en la pantalla de Albumes, por lo tanto se considera una prueba exitosa|
+||Para las pruebas E2E, de igual forma las aserciones realizadas en la implementación de la prueba para validar y verificar el flujo que se debe seguir para listar los albumes fueron exitosas|
+|[HU02](HU02)|En cuanto a las pruebas manuales, se logró obtener el detalle del album, la información en este caso no proviene directamente del API Rest, sino que se tiene de la lista ya obtenida en la vista anterior, de igual forma se considera esta como una prueba exitosa|
+||Para las pruebas E2E, aunque hubo una dependencia con el módulo desarrollado en la HU01, de igual forma el acceso a la información se logró como se esperaba, el resultado también se considera exitoso|
 
 
