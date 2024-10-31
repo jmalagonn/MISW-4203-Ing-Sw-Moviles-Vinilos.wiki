@@ -94,7 +94,7 @@ Con respecto al Sprint 1, en el cual se trabajarán las historias de usuario HU0
 
 ## Linea de tiempo Sprint 1
 
-![image](https://github.com/user-attachments/assets/a3ecd04a-5d4e-4b24-acfb-d4d0d2998bb4)
+![image](https://github.com/user-attachments/assets/c4b7010a-44f2-4207-bb67-17aa8869c65f)
  
 ## Resultados
 
