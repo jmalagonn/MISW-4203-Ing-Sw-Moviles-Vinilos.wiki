@@ -5,3 +5,7 @@
 ### [-> Enlace a Incidencias Encontradas](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Incidencia%22+sort%3Acreated-asc)
 
 # pruebas automatizadas
+
+## Casos de prueba Espresso
+
+## Scripts de pruebas
