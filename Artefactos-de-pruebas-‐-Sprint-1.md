@@ -1,7 +1,7 @@
 # Pruebas manuales E2E
 
 ## Inventario de casos de pruebas
-Este enlace dirige al inventario de pruebas, donde se utiliza el formato establecido para su descripción.
+Este enlace dirige al inventario de pruebas, donde se utiliza el formato establecido para su descripción y redirección a video de evidencia de cada prueba:
 
 [-> Enlace a Inventario de Pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/mg_sanchezb1_uniandes_edu_co/ESMqGQa3phlKv2u_kcoTP4oBm5oLkcuK03FdD51yveAuJg?e=nyf27o)
 
