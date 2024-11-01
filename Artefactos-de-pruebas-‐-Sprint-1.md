@@ -7,6 +7,13 @@
 # pruebas automatizadas E2E
 
 ## Casos de prueba Espresso
+| ID  | HU | Nombre de Prueba                          |
+|-----|-----------|------------------------------------|
+| 1   | HU01      | Login fallido                      |
+| 2   | HU01      | Login exitoso para visitante       |
+| 3   | HU01      | Login exitoso para admin           |
+| 4   | HU01      | Login más visualización de álbumes |
+| 5   | HU01      | Login más filtro de álbum          |
 
 
 ## Scripts de pruebas
