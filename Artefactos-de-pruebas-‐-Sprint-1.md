@@ -1,10 +1,16 @@
 # Pruebas manuales E2E
 
-### [-> Enlace a Inventario de Pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/mg_sanchezb1_uniandes_edu_co/ESMqGQa3phlKv2u_kcoTP4oBm5oLkcuK03FdD51yveAuJg?e=nyf27o)
+## Inventario de casos de pruebas
+Este enlace dirige al inventario de pruebas, donde se utiliza el formato establecido para su descripción.
 
-### [-> Enlace a Incidencias Encontradas](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Incidencia%22+sort%3Acreated-asc)
+[-> Enlace a Inventario de Pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/mg_sanchezb1_uniandes_edu_co/ESMqGQa3phlKv2u_kcoTP4oBm5oLkcuK03FdD51yveAuJg?e=nyf27o)
 
-# pruebas automatizadas E2E
+## Reporte de defectos
+Al realizar las pruebas manuales, se identificaron algunos defectos, los cuales se detallan en el siguiente enlace:
+
+[-> Enlace a Incidencias Encontradas](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Incidencia%22+sort%3Acreated-asc)
+
+# Pruebas automatizadas E2E
 
 ## Casos de prueba Espresso
 | ID  | HU | Nombre de Prueba                          |
