@@ -13,18 +13,20 @@ Al realizar las pruebas manuales, se identificaron algunos defectos, los cuales 
 # Pruebas automatizadas E2E
 
 ## Casos de prueba Espresso
-| ID  | HU | Nombre de Prueba                          |
-|-----|-----------|------------------------------------|
-| 1   | HU01      | Login fallido                      |
-| 2   | HU01      | Login exitoso para visitante       |
-| 3   | HU01      | Login exitoso para admin           |
-| 4   | HU01      | Login más visualización de álbumes |
-| 5   | HU01      | Login más filtro de álbum          |
-| 6   | HU01      | Mostrar el detalle de un álbum como usuario admin |
-| 7   | HU01      | Mostrar el detalle de un álbum como usuario visitante |
-| 8   | HU01      | Validar que el botón de agregar track sea visible para admin |
-| 9   | HU01      | Validar que el botón de agregar track no sea visible para visitante|
-| 10  | HU01      | Volver al listado de álbumes con el botón Volver |
+
+ID | HU | Nombre de Prueba | Script
+-- | -- | -- | --
+1 | HU01 | Login fallido | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginFailTest.kt)
+2 | HU01 | Login exitoso para visitante | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginSussesfulVisitor.kt)
+3 | HU01 | Login exitoso para admin | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginSussesfulAdmin.kt)
+4 | HU01 | Login más visualización de álbumes | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginViewAlbums.kt)
+5 | HU01 | Login más filtro de álbum | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginFilterAlbum.kt) 
+6 | HU02 | Mostrar el detalle de un álbum   como usuario admin | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/ViewDetailAlbumAdmin.kt)
+7 | HU02 | Mostrar el detalle de un álbum   como usuario visitante | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/ViewDetailAlbumVisitor.kt)
+8 | HU02 | Validar que el botón de agregar   track sea visible para admin | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/AddTrackAdmin.kt)|
+9 | HU02 | Validar que el botón de agregar   track no sea visible para visitante | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/AddTrackVisitor.kt) 
+10 | HU02 | Volver al listado de álbumes con   el botón Volver | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/DetailAlbumBackButtom.kt) | 
+
 
 ## Scripts de pruebas
 Se crean archivos para ejecutar las pruebas de forma secuencial, llamados **AllTestSuiteHU01** y **AllTestSuiteHU02**. Para ejecutar las pruebas, haz clic derecho sobre uno de estos archivos y selecciona "Run".
