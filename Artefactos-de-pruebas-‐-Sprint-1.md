@@ -50,4 +50,5 @@ Al correr las pruebas se evidencia su correcta ejecución, a continuación, las 
 ![image](https://github.com/user-attachments/assets/fa5b1fda-f763-4edd-b5ec-4735f294ed3d)
 
 #### 2.2 AllSuiteTestHU02
+![image](https://github.com/user-attachments/assets/2c940d1a-8320-43fb-ad10-b0f66dc72236)
 
