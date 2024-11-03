@@ -20,7 +20,11 @@ Al realizar las pruebas manuales, se identificaron algunos defectos, los cuales 
 | 3   | HU01      | Login exitoso para admin           |
 | 4   | HU01      | Login más visualización de álbumes |
 | 5   | HU01      | Login más filtro de álbum          |
-
+| 6   | HU01      | Mostrar el detalle de un álbum como usuario admin |
+| 7   | HU01      | Mostrar el detalle de un álbum como usuario visitante |
+| 8   | HU01      | Validar que el botón de agregar track sea visible para admin |
+| 9   | HU01      | Validar que el botón de agregar track no sea visible para visitante|
+| 10  | HU01      | Volver al listado de álbumes con el botón Volver |
 
 ## Scripts de pruebas
 Se crean archivos para ejecutar las pruebas de forma secuencial, llamados **AllTestSuiteHU01** y **AllTestSuiteHU02**. Para ejecutar las pruebas, haz clic derecho sobre uno de estos archivos y selecciona "Run".
