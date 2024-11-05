@@ -16,6 +16,7 @@
 * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 ------------------
 ### Sprint 2
+* [Reuniones](Reuniones-Sprint-2)
 * [Tareas HU03](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU03%22+sort%3Acreated-asc)
 * [Tareas HU04](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU04%22+sort%3Acreated-asc)
 * [Tareas HU05](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU05%22+sort%3Acreated-asc)
