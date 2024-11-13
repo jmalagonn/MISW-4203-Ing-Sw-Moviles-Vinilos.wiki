@@ -11,7 +11,12 @@ En este caso se utilizan corutinas para el uso de solicitudes HTTPS
 ![image](https://github.com/user-attachments/assets/054547a3-b6ac-46fd-83ed-bf10451fd569)
 
 ## Caché
-* Para garantizar una experiencia Offline en caso de que se tengan problemas de red
+* Para garantizar una experiencia Offline en caso de que se tengan problemas de red utilizamos Room de Jetpack que proporciona una capa de abstracción
+sobre SQLite la cual nos permite almacenar datos estructurados en Caché. Para mantener la información actualizada en primera instancia se consulta la
+API del backend y en caso no obtener respuesta o tener algún error de red, se consulta los datos almacenados en Caché, para ello se implemento el siguiente código.
+
+![image](https://github.com/user-attachments/assets/21861fc9-ec03-4877-8901-511a4ee52d8a)
+ 
 
 ## Memoria
 * Modificar el ciclo de procesamiento de la respuesta del servidor, se modifica el uso de la variable Item para hacer un solo espacio de memoria y evitar la creación de variables por cada iteración. Este cambio aplica para las funciones GetAlbums, GetArtists y GetCollectors
