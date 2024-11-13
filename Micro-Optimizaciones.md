@@ -36,6 +36,9 @@
 
 ![image](https://github.com/user-attachments/assets/610c9c7b-e125-47f5-8c79-773e4ce8422c)
 
+![image](https://github.com/user-attachments/assets/f9ec6c05-e5ad-40ce-bdfb-282c30fb58da)
+
+
 ## Internacionalización
 * Como buena práctica y para facilidad de manejar varios idiomas en el código se recomienda almacenar las cadenas de texto en Strings.xml
 
