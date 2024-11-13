@@ -21,7 +21,7 @@
 * [Tareas HU03](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU03%22+sort%3Acreated-asc)
 * [Tareas HU04](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU04%22+sort%3Acreated-asc)
 * [Tareas HU05](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU05%22+sort%3Acreated-asc)
-* [Micro-Optimizaciones](Micro-Optimizaciones)
+* [Micro optimizaciones](Micro-Optimizaciones)
 ------------------
 ### Sprint 3
 * [Tareas HU06](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU06%22+sort%3Acreated-asc)
