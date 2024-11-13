@@ -1,3 +1,18 @@
+## Corutinas
+* Con el uso de Corutinas en kotlin se logran varias mejoras, algunas de ellas son: 
+
+    *  Evitar bloqueos en el hilo principal y errores de tipo ANR
+    *  Se pueden cancelar tareas en progreso cuando ya no son necesarias y liberando recursos.
+    *  Permiten la ejecución de múltiples tareas asíncronamente sin comprometer en gran medida el rendimiento o hilo principal de la aplicación.
+    *  Código más sencillo de leer dado que se evita el uso de callbacks
+
+En este caso se utilizan corutinas para el uso de solicitudes HTTPS
+
+![image](https://github.com/user-attachments/assets/054547a3-b6ac-46fd-83ed-bf10451fd569)
+
+## Caché
+* Para garantizar una experiencia Offline en caso de que se tengan problemas de red
+
 ## Memoria
 * Modificar el ciclo de procesamiento de la respuesta del servidor, se modifica el uso de la variable Item para hacer un solo espacio de memoria y evitar la creación de variables por cada iteración. Este cambio aplica para las funciones GetAlbums, GetArtists y GetCollectors
 
