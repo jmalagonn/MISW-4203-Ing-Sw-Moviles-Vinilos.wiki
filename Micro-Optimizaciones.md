@@ -54,4 +54,21 @@
 Se agrega paddingEnd a todos los objetos señalados:
 
 ![image](https://github.com/user-attachments/assets/b750e99e-6acf-4537-a723-b9178a6338d7)
+
+* Para facilitar la traducción de texto de la aplicación no se debe concatenar texto directamente en el código, todo texto debe ser almacenado en Strings.xml y se pueden usar marcadores de posición (%s) para concatenar alguna variable en tiempo de ejecución. 
+
+**Antes:** 
+
+![image](https://github.com/user-attachments/assets/da7f1d96-ea2b-458c-a642-5217b443c3e2)
+
+**Después:**
+
+![image](https://github.com/user-attachments/assets/d024a7bf-7341-4679-999b-074696927cf9)
+
+![image](https://github.com/user-attachments/assets/8a10462d-d755-4227-bce0-e76e41f98e76)
+
+Se aplica este cambio para los siguientes elementos: 
+
+![image](https://github.com/user-attachments/assets/80952e3d-ce23-4533-bdaa-d86cf0cf8138)
+
  
