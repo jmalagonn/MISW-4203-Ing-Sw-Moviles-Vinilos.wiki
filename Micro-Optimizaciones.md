@@ -36,3 +36,22 @@
 
 ![image](https://github.com/user-attachments/assets/610c9c7b-e125-47f5-8c79-773e4ce8422c)
 
+## Internacionalización
+* Como buena práctica y para facilidad de manejar varios idiomas en el código se recomienda almacenar las cadenas de texto en Strings.xml
+
+**Antes:**
+
+![image](https://github.com/user-attachments/assets/5002b4d1-2951-4c3f-80a1-0af1c89a4d9d)
+
+**Después:**
+
+![image](https://github.com/user-attachments/assets/1dbc661d-a188-4f0e-be8e-108b40dc3e93)
+
+* Los objetos deben guardar simetría, cuando se usa la etiqueta paddingStart se recomienda también agregar paddingEnd y manejar la simetría desde el código.
+
+![image](https://github.com/user-attachments/assets/0603b966-9732-4d06-9267-50687cd2e335)
+
+Se agrega paddingEnd a todos los objetos señalados:
+
+![image](https://github.com/user-attachments/assets/b750e99e-6acf-4537-a723-b9178a6338d7)
+ 
