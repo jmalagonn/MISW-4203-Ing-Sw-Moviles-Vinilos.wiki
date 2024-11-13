@@ -19,3 +19,8 @@
 **Después:** 
 
 ![image](https://github.com/user-attachments/assets/990c4f37-ea9c-481e-ba57-0a43d45cab4a)
+
+* Eliminación de Recursos no utilizados: 
+
+![image](https://github.com/user-attachments/assets/610c9c7b-e125-47f5-8c79-773e4ce8422c)
+
