@@ -1,4 +1,16 @@
-## Performance
+## Memoria
+* Modificar el ciclo de procesamiento de la respuesta del servidor, se modifica el uso de la variable Item para hacer un solo espacio de memoria y evitar la creación de variables por cada iteración. Este cambio aplica para las funciones GetAlbums, GetArtists y GetCollectors
+
+**Antes:**
+
+![image](https://github.com/user-attachments/assets/90f11a22-05da-4158-9387-9a739ed03673)
+
+**Después:**
+
+![image](https://github.com/user-attachments/assets/633c126e-79f3-4dee-ade1-817c3465a3b9)
+
+
+## Rendimiento
 * Ruta del vector muy larga (1070 caracteres), lo que afecta negativamente al rendimiento. Se reduce el vector del icono para que no afecte el rendimiento.
 
 **Antes:**
