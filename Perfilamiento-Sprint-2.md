@@ -17,6 +17,8 @@
 ![image](https://github.com/user-attachments/assets/ee1bcd21-55f5-4f01-9c15-360cc0854f7d)
 En total se están usando 248660 espacios de memoria
 ![image](https://github.com/user-attachments/assets/3bd017ae-94fd-407d-941e-37431573235e)
+* En el siguiente grafico se observa que la aplicación esta usando alrededor de 5606 espacios de memoria de los cuales se liberan 4617 gracias a el Garbage Collector 
+![image](https://github.com/user-attachments/assets/572abe61-4718-4b03-9bfc-099c4e1a45a1)
 
 
 
