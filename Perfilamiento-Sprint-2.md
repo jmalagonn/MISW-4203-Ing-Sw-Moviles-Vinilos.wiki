@@ -13,6 +13,11 @@
 * **CPU Máximo:** 51 % - Se registró al seleccionar un álbum y mostrar su detalle
 * **Memoria Máxima:** 204,6 MB
 ![image](https://github.com/user-attachments/assets/f8c89c73-7a04-4fdb-b84e-29a640c9839e)
+* **Uso de Memoria:** Como se muestra en la siguiente imagen las Clases del proyecto que más almacenan espacios de memoria son las de Álbum, DataBiding de Álbum y el Adaptador de Álbum lo cual es coherente con la información obtenida desde el Backend.
+![image](https://github.com/user-attachments/assets/ee1bcd21-55f5-4f01-9c15-360cc0854f7d)
+En total se están usando 248660 espacios de memoria
+![image](https://github.com/user-attachments/assets/3bd017ae-94fd-407d-941e-37431573235e)
+
 
 
 # Perfilamiento Final
