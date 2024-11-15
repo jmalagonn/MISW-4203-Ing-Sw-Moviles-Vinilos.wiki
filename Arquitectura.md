@@ -65,7 +65,7 @@ Este modulo está encargado de presentar los coleccionistas y el detalle de cada
 ![Diagrama de clases drawio](https://github.com/user-attachments/assets/a5003ecc-d668-4c6e-b0dc-27e63f074949)
 
 ## Diagrama de paquetes y componentes
-![Diagrama de clases](https://github.com/user-attachments/assets/260e17ba-9c99-4448-b57e-38bf1857c9d5)
+![image](https://github.com/user-attachments/assets/59001963-e016-42f7-b007-81e27308e6a1)
 
 # Diagrama de navegación
 
