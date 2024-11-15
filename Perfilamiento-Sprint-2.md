@@ -21,5 +21,9 @@ En total se están usando 248660 espacios de memoria
 ![image](https://github.com/user-attachments/assets/572abe61-4718-4b03-9bfc-099c4e1a45a1)
 
 
-
 # Perfilamiento Final
+![image](https://github.com/user-attachments/assets/bbe49152-8659-46c7-9241-e521170b3027)
+![image](https://github.com/user-attachments/assets/7eedecb6-8ec4-4d3e-870f-f5da96a111b7)
+![image](https://github.com/user-attachments/assets/6deb4fac-6225-4c41-ba74-fe833a417cd0)
+![image](https://github.com/user-attachments/assets/753cc51e-7bf0-44ad-8833-94f5de6f7386)
+![image](https://github.com/user-attachments/assets/71a500f9-cb35-4896-abbc-d9de288a8805)
