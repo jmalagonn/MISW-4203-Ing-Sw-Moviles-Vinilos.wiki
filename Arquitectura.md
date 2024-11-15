@@ -52,17 +52,17 @@ La estructura de archivos implementada en el proyecto es de la siguiente forma:
 
 ## Albumes
 
-Este modulo está encargado de presentar los albumes y el detalle de cada uno provistos por el API Rest, a continuación se presenta su modelo de clases:
-
-![image](https://github.com/user-attachments/assets/f50b8000-0cb8-4f76-b0ae-50f176354cc8)
+Este modulo está encargado de presentar los albumes y el detalle de cada uno provistos por el API Rest.
 
 ## Artistas
 
-Este modulo está encargado de presentar los artistas y el detalle de cada uno provistos por el API Rest, a continuación se presenta su modelo de clases:
+Este modulo está encargado de presentar los artistas y el detalle de cada uno provistos por el API Rest.
 
-## Coleccionistas
+Este modulo está encargado de presentar los coleccionistas y el detalle de cada uno provistos por el API Rest.
 
-Este modulo está encargado de presentar los coleccionistas y el detalle de cada uno provistos por el API Rest, a continuación se presenta su modelo de clases:
+## Diagrama de clases
+
+![Diagrama de clases drawio](https://github.com/user-attachments/assets/a5003ecc-d668-4c6e-b0dc-27e63f074949)
 
 ## Diagrama de paquetes y componentes
 ![image](https://github.com/user-attachments/assets/b635262b-b981-473e-ac18-93c67604de49)
