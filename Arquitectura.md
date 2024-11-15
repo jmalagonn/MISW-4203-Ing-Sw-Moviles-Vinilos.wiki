@@ -22,7 +22,7 @@ Además de este patron, en la capa modelo se implemetará el patrón **repositor
 
 # Conexion con Backend
 
-La aplicacion encargada de manejar y controlar la logica de negocio esta alojada en el siguiente repositorio: [Repositorio](https://github.com/[MISW-4104-Web/BackVynils](https://github.com/MISW-4104-Web/BackVynils/tree/master)/tree/master); esta expone una API Rest, la cual sera consumida por la aplicacion desarrollada en este proyecto.
+La aplicacion encargada de manejar y controlar la logica de negocio esta alojada en el siguiente repositorio: [MISW-4104-Web/BackVynils](https://github.com/MISW-4104-Web/BackVynils/tree/master)/tree/master); esta expone una API Rest, la cual sera consumida por la aplicacion desarrollada en este proyecto.
 
 # Estructura de archivos y componentes
 
