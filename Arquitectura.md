@@ -44,13 +44,21 @@ La estructura de archivos implementada en el proyecto es de la siguiente forma:
          └──/...         
 ```
 
-# Componentes core
+# Componentes y modulos core
 
 ## Albumes
 
-Este componente está encargado de presentar los albumes provistor por el API Rest, a continuación se presenta su modelo de clases:
+Este modulo está encargado de presentar los albumes y el detalle de cada uno provistos por el API Rest, a continuación se presenta su modelo de clases:
 
 ![image](https://github.com/user-attachments/assets/f50b8000-0cb8-4f76-b0ae-50f176354cc8)
+
+## Artistas
+
+Este modulo está encargado de presentar los artistas y el detalle de cada uno provistos por el API Rest, a continuación se presenta su modelo de clases:
+
+## Coleccionistas
+
+Este modulo está encargado de presentar los coleccionistas y el detalle de cada uno provistos por el API Rest, a continuación se presenta su modelo de clases:
 
 ## Diagrama de paquetes y componentes
 ![image](https://github.com/user-attachments/assets/b635262b-b981-473e-ac18-93c67604de49)
