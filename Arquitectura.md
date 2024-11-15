@@ -61,11 +61,10 @@ Este modulo está encargado de presentar los artistas y el detalle de cada uno p
 Este modulo está encargado de presentar los coleccionistas y el detalle de cada uno provistos por el API Rest.
 
 ## Diagrama de clases
-
-![Diagrama de clases drawio](https://github.com/user-attachments/assets/a5003ecc-d668-4c6e-b0dc-27e63f074949)
+![Diagrama de clases drawio (1)](https://github.com/user-attachments/assets/45a75399-d540-43e5-947a-870747171f9b)
 
 ## Diagrama de paquetes y componentes
-![image](https://github.com/user-attachments/assets/59001963-e016-42f7-b007-81e27308e6a1)
+![image](https://github.com/user-attachments/assets/b635262b-b981-473e-ac18-93c67604de49)
 
 # Diagrama de navegación
 
