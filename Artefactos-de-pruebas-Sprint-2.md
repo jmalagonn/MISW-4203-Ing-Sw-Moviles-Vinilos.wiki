@@ -25,13 +25,16 @@ ID | HU | Nombre de Prueba | Script
 8 | HU02 | Validar que el botón de agregar   track sea visible para admin | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/AddTrackAdmin.kt)|
 9 | HU02 | Validar que el botón de agregar   track no sea visible para visitante | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/AddTrackVisitor.kt) 
 10 | HU02 | Volver al listado de álbumes con   el botón Volver | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/DetailAlbumBackButtom.kt) | 
-11 | HU03 | Mostrar listado de artistas | | 
-12 | HU04 | Mostrar Detalle de artistas | |
-13 | HU04 | Mostrar listado y detalle de artistas sin internet | |
-14 | HU05 | Mostrar listado de coleccionistas | |
-15 | HU06 | Mostrar detalle de coleccionistas | | 
-16 | HU06 | Mostrar listado y detalle de artistas sin internet| |
-17 | HU07 | Mostrar listado y detalle de álbumes sin internet| |
+11 | HU03 | Visualizar listado de artistas | | 
+12 | HU03 | Realizar filtro de artista | |
+13 | HU04 | Visualizar detalle de un artista| |
+14 | HU04 | Volver a listado de artista con botón volver | |
+15 | HU04 | Visualizar listado y detalle de un artista - Sin internet | | 
+16 | HU05 | Visualizar listado de coleccionista | |
+17 | HU05 | Realizar filtro de coleccionista | |
+17 | HU06 | Visualizar detalle de un coleccionista | |
+17 | HU06 | Volver a listado de coleccionista con botón volver | |
+17 | HU06 | Visualizar listado y detalle de un coleccionista - Sin internet | |
 
 
 
