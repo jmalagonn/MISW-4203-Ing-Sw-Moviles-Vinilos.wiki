@@ -37,7 +37,20 @@ ID | HU | Nombre de Prueba | Script
 17 | HU06 | Visualizar listado y detalle de un coleccionista - Sin internet | |
 
 
+### Resultados de pruebas
+Al correr las pruebas se evidencia su correcta ejecución, a continuación, las evidencias:
 
+#### AllSuiteTestHU01
+![image](https://github.com/user-attachments/assets/fa5b1fda-f763-4edd-b5ec-4735f294ed3d)
+
+#### AllSuiteTestHU02
+![image](https://github.com/user-attachments/assets/2c940d1a-8320-43fb-ad10-b0f66dc72236)
+
+#### AllSuiteTestHU03HU04
+![image](https://github.com/user-attachments/assets/f8f96e80-cdfa-4526-8ce9-89da70433881)
+
+#### AllSuiteTestHU05HU06
+![image](https://github.com/user-attachments/assets/a6714a34-56a0-4935-b5e8-64ee00e2bcaa)
 
 
 
