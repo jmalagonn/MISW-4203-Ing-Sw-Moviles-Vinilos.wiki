@@ -18,7 +18,7 @@
 
 ## Arquitectura - Sprint 2
 
-[Arquitectura de la solución](Arquitectura-Sprint-2)
+[Arquitectura de la solución - Sprint 2](Arquitectura-Sprint-2)
 
 # Contexto de la estrategia de pruebas
 
