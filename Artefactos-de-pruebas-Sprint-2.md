@@ -6,7 +6,7 @@ Este enlace dirige al inventario de pruebas, donde se utiliza el formato estable
 
 [-> Enlace a Inventario de Pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/mg_sanchezb1_uniandes_edu_co/EXCxSeGnj7ZDs6vt9WFujHgBc1961ErdOQJJF6SU_VT_Ag?e=BIFkOc)
 
-[-> Archivo XLSX](https://github.com/user-attachments/files/17787026/inventario-pruebas-funcionales.-.Semana.6.xlsx)
+[-> Descarga de archivo XLSX](https://github.com/user-attachments/files/17787026/inventario-pruebas-funcionales.-.Semana.6.xlsx)
 
 
 # Pruebas automatizadas E2E
