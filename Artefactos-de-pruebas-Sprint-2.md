@@ -28,13 +28,13 @@ ID | HU | Nombre de Prueba | Script
 11 | HU03 | Visualizar listado de artistas | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginViewArtist.kt) | 
 12 | HU03 | Realizar filtro de artista | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginFilterArtist.kt) |
 13 | HU04 | Visualizar detalle de un artista| [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/ViewDetailArtist.kt) |
-14 | HU04 | Volver a listado de artista con botón volver | |
-15 | HU04 | Visualizar listado y detalle de un artista - Sin internet | | 
-16 | HU05 | Visualizar listado de coleccionista | |
-17 | HU05 | Realizar filtro de coleccionista | |
-17 | HU06 | Visualizar detalle de un coleccionista | |
-17 | HU06 | Volver a listado de coleccionista con botón volver | |
-17 | HU06 | Visualizar listado y detalle de un coleccionista - Sin internet | |
+14 | HU04 | Volver a listado de artista con botón volver | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/DetailArtistBackButtom.kt) |
+15 | HU04 | Visualizar listado y detalle de un artista - Sin internet | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginViewArtistOffline.kt) | 
+16 | HU05 | Visualizar listado de coleccionista | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginViewCollectors.kt) |
+17 | HU05 | Realizar filtro de coleccionista | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginFIlterCollector.kt)  |
+17 | HU06 | Visualizar detalle de un coleccionista | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginViewCollectorDetail.kt) |
+17 | HU06 | Volver a listado de coleccionista con botón volver | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/GoBackToCollectorsList.kt) |
+17 | HU06 | Visualizar listado y detalle de un coleccionista - Sin internet | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginViewCollectorsOffline.kt) |
 
 
 ## Resultados de pruebas
