@@ -25,7 +25,7 @@ ID | HU | Nombre de Prueba | Script
 8 | HU02 | Validar que el botón de agregar   track sea visible para admin | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/AddTrackAdmin.kt)|
 9 | HU02 | Validar que el botón de agregar   track no sea visible para visitante | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/AddTrackVisitor.kt) 
 10 | HU02 | Volver al listado de álbumes con   el botón Volver | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/DetailAlbumBackButtom.kt) | 
-11 | HU03 | Visualizar listado de artistas | | 
+11 | HU03 | Visualizar listado de artistas | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginViewArtist.kt) | 
 12 | HU03 | Realizar filtro de artista | |
 13 | HU04 | Visualizar detalle de un artista| |
 14 | HU04 | Volver a listado de artista con botón volver | |
