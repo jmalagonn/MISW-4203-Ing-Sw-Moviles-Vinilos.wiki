@@ -108,11 +108,11 @@ Con respecto al Sprint 1, en el cual se trabajarán las historias de usuario HU0
 
 ## Linea de tiempo Sprint 1
 
-En el siguiente link se encontrará la matriz de pruebas manuales y las evidencias y scripts de pruebas automatizadas
 ![image](https://github.com/user-attachments/assets/399b899a-64ec-4633-8563-a3f551d8c8f2)
  
 ## Resultados
 
+En el siguiente link se encontrará la matriz de pruebas manuales y las evidencias y scripts de pruebas automatizadas
 [Resultados de pruebas - Sprint 2](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/wiki/Artefactos-de-pruebas-Sprint-2)
 
 |HU|Resultados obtenidos
