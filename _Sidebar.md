@@ -21,11 +21,11 @@
 * [Tareas HU03](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU03%22+sort%3Acreated-asc)
 * [Tareas HU04](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU04%22+sort%3Acreated-asc)
 * [Tareas HU05](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU05%22+sort%3Acreated-asc)
+* [Tareas HU06](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU06%22+sort%3Acreated-asc)
 * [Resultados de Estrategia de Pruebas - Sprint 2](Artefactos-de-pruebas-Sprint-2)
 * [Perfilamiento](Perfilamiento-Sprint-2)
 * [Micro optimizaciones](Micro-Optimizaciones)
 ------------------
 ### Sprint 3
-* [Tareas HU06](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU06%22+sort%3Acreated-asc)
 * [Tareas HU07](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU07%22+sort%3Acreated-asc)
 * [Tareas HU08](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU08%22+sort%3Acreated-asc)
