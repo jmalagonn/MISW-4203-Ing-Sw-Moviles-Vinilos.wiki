@@ -85,18 +85,34 @@ Con respecto al Sprint 1, en el cual se trabajarán las historias de usuario HU0
 
 |HU|Actividades|Horas
 |--|-----------|------
-|[HU01](HU01)|Prueba de verificación y validación manual en la cual se evidencia que al acceder a la sección de albumes la lista correspondiente es mostrada en una grilla de 3 columnas|1
-||Implementación de los escenarios necesarios para la verificación y validación atuomatizada por medio de Esperesso, además incluyendo cada uno de los criterios de aceptación definidos en la HU|2
+|[HU01](HU01)|Prueba de verificación y validación manual en la cual se evidencia que al acceder a la sección de álbumes la lista correspondiente es mostrada en una grilla de 3 columnas|1
+||Implementación de los escenarios necesarios para la verificación y validación automatizada por medio de Esperesso, además incluyendo cada uno de los criterios de aceptación definidos en la HU|2
 ||Validación de resultados y, de ser necesario se corregirán los casos fallidos para garantizar la completitud de la HU|1
-|[HU02](HU02)|Prueba de verificación y validación manual en la cual se evidencia que al acceder a la sección de albumes y luego a un album en especifico, el detalle del mismo se muestra en le pantalla|1
-||Implementación de los escenarios necesarios para la verificación y validación atuomatizada por medio de Esperesso, además incluyendo cada uno de los criterios de aceptación definidos en la HU|2
+|[HU02](HU02)|Prueba de verificación y validación manual en la cual se evidencia que al acceder a la sección de álbumes y luego a un álbum en específico, el detalle del mismo se muestra en le pantalla|1
+||Implementación de los escenarios necesarios para la verificación y validación automatizada por medio de Esperesso, además incluyendo cada uno de los criterios de aceptación definidos en la HU|2
 ||Validación de resultados y, de ser necesario se corregirán los casos fallidos para garantizar la completitud de la HU|1
+|[HU03](HU03)|Prueba de verificación y validación manual en la cual se evidencia que al acceder a la sección de artistas la lista correspondiente es mostrada en una grilla de 3 columnas|1
+||Implementación de los escenarios necesarios para la verificación y validación automatizada por medio de Esperesso, además incluyendo cada uno de los criterios de aceptación definidos en la HU|2
+||Validación de resultados y, de ser necesario se corregirán los casos fallidos para garantizar la completitud de la HU|1
+|[HU04](HU04)|Prueba de verificación y validación manual en la cual se evidencia que al acceder a la sección de artistas y luego a un artista en especifico, el detalle del mismo se muestra en le pantalla|1
+||Implementación de los escenarios necesarios para la verificación y validación automatizada por medio de Esperesso, además incluyendo cada uno de los criterios de aceptación definidos en la HU|2
+||Validación de resultados y, de ser necesario se corregirán los casos fallidos para garantizar la completitud de la HU|1
+|[HU05](HU05)|Prueba de verificación y validación manual en la cual se evidencia que al acceder a la sección de coleccionistas la lista correspondiente es mostrada en una grilla de 3 columnas|1
+||Implementación de los escenarios necesarios para la verificación y validación automatizada por medio de Esperesso, además incluyendo cada uno de los criterios de aceptación definidos en la HU|2
+||Validación de resultados y, de ser necesario se corregirán los casos fallidos para garantizar la completitud de la HU|1
+|[HU06](HU06)|Prueba de verificación y validación manual en la cual se evidencia que al acceder a la sección de coleccionistas y luego a un coleccionista en específico, el detalle del mismo se muestra en le pantalla|1
+||Implementación de los escenarios necesarios para la verificación y validación automatizada por medio de Esperesso, además incluyendo cada uno de los criterios de aceptación definidos en la HU|2
+||Validación de resultados y, de ser necesario se corregirán los casos fallidos para garantizar la completitud de la HU|1
+
+
 
 ## Linea de tiempo Sprint 1
 
 ![image](https://github.com/user-attachments/assets/c4b7010a-44f2-4207-bb67-17aa8869c65f)
  
 ## Resultados
+
+[Resultados de pruebas - Sprint 2](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/wiki/Artefactos-de-pruebas-Sprint-2)
 
 |HU|Resultados obtenidos
 |--|--------------------------------------------------------
