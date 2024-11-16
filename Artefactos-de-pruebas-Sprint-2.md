@@ -26,8 +26,8 @@ ID | HU | Nombre de Prueba | Script
 9 | HU02 | Validar que el botón de agregar   track no sea visible para visitante | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/AddTrackVisitor.kt) 
 10 | HU02 | Volver al listado de álbumes con   el botón Volver | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/DetailAlbumBackButtom.kt) | 
 11 | HU03 | Visualizar listado de artistas | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginViewArtist.kt) | 
-12 | HU03 | Realizar filtro de artista | |
-13 | HU04 | Visualizar detalle de un artista| |
+12 | HU03 | Realizar filtro de artista | [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/LoginFilterArtist.kt) |
+13 | HU04 | Visualizar detalle de un artista| [Script](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/blob/develop/app/src/androidTest/java/co/edu/uniandes/misw4203/proyectovinilos/ViewDetailArtist.kt) |
 14 | HU04 | Volver a listado de artista con botón volver | |
 15 | HU04 | Visualizar listado y detalle de un artista - Sin internet | | 
 16 | HU05 | Visualizar listado de coleccionista | |
