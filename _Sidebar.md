@@ -18,6 +18,8 @@
 ------------------
 ### Sprint 2
 * [Reuniones](Reuniones-Sprint-2)
+* [Arquitectura - Sprint 2](Arquitectura-Sprint-2)
+* [Estrategia de pruebas - Sprint 2](Estrategia-pruebas-Sprint-2)
 * [Tareas HU03](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU03%22+sort%3Acreated-asc)
 * [Tareas HU04](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU04%22+sort%3Acreated-asc)
 * [Tareas HU05](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU05%22+sort%3Acreated-asc)
