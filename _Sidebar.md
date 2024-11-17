@@ -27,6 +27,7 @@
 * [Tareas HU04](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU04%22+sort%3Acreated-asc)
 * [Tareas HU05](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU05%22+sort%3Acreated-asc)
 * [Tareas HU06](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU06%22+sort%3Acreated-asc)
+* [APK](APK-Sprint-2)
 ------------------
 ### Sprint 3
 * [Tareas HU07](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU07%22+sort%3Acreated-asc)
