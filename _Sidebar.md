@@ -32,5 +32,6 @@
 * [Velocidad Sprint 2](Velocidad-Sprint-2)
 ------------------
 ### Sprint 3
+* [Reuniones](Reuniones-Sprint-3)
 * [Tareas HU07](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU07%22+sort%3Acreated-asc)
 * [Tareas HU08](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU08%22+sort%3Acreated-asc)
