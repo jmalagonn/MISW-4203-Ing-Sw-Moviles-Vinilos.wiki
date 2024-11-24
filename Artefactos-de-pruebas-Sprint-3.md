@@ -2,11 +2,11 @@
 
 ## Inventario de casos de pruebas
 Este enlace dirige al inventario de pruebas, donde se utiliza el formato establecido para su descripción y redirección a video de evidencia de cada prueba:
-![image](https://github.com/user-attachments/assets/bdbd69f8-931b-468b-adc1-052fcebe7ea6)
+![image](https://github.com/user-attachments/assets/9d755a85-61a6-4782-b067-3887ea325951)
 
 [-> Enlace a Inventario de Pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/mg_sanchezb1_uniandes_edu_co/EUDKhPJn8FNCof0B3SzhkLYBvzlM7F9JN3ePchGIE5H_zw?e=oLJfoR)
 
-[-> Descarga de archivo XLSX](https://github.com/user-attachments/files/17787026/inventario-pruebas-funcionales.-.Semana.6.xlsx)
+[-> Descarga inventario pruebas funcionales](https://github.com/user-attachments/files/17893713/inventario-pruebas-funcionales.-.Semana.7.xlsx)
 
 
 # Pruebas automatizadas E2E
