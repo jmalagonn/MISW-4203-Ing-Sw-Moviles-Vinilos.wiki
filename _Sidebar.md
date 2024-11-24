@@ -33,5 +33,8 @@
 ------------------
 ### Sprint 3
 * [Reuniones](Reuniones-Sprint-3)
+* [Arquitectura - Sprint 3](Arquitectura-Sprint-3)
+* [Estrategia de pruebas - Sprint 3](Estrategia-pruebas-Sprint-3)
+* [Resultados de Pruebas - Sprint 3](Artefactos-de-pruebas-Sprint-3)
 * [Tareas HU07](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU07%22+sort%3Acreated-asc)
 * [Tareas HU08](https://github.com/jmalagonn/MISW-4203-Ing-Sw-Moviles-Vinilos/issues?q=in%3Atitle+%22Task+HU08%22+sort%3Acreated-asc)
