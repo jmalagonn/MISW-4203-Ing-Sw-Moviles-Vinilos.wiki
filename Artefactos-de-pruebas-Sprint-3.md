@@ -60,3 +60,6 @@ Al correr las pruebas se evidencia su correcta ejecución, a continuación, las 
 
 ### AllSuiteTestHU08
 ![image](https://github.com/user-attachments/assets/8bf36e91-81f2-4302-b4fe-754cbbbf6b10)
+
+# Pruebas de reconocimiento en Firebase TestLab
+
