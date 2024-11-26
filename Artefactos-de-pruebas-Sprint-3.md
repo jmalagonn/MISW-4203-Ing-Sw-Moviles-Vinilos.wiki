@@ -79,6 +79,9 @@ matrix-66ft51u1wf9ya | Nexus 6P | 27 | Portrait | Error | [Video](https://drive.
 matrix-66ft51u1wf9ya | Medium Phone 7 inches (ARM) | 34 | Portrait | Error | [Video](https://drive.google.com/file/d/19TBFOJoyKgl6xYYJPHgVrIZjMmG7hc02/view?usp=drive_link) | [Gráfico rastreo](https://drive.google.com/file/d/1ZfIJb5TndL8K_tKlKZTpedZC2_mYY1Sj/view?usp=drive_link)
 matrix-66ft51u1wf9ya | Medium Tablet 10 inches | 34 | Portrait | Error | [Video](https://drive.google.com/file/d/1y0mHBeyzBp2c5H9l8_MihSMhiD5d0VVE/view?usp=sharing) | [Gráfico rastreo](https://drive.google.com/file/d/1WHMwWDMFrNGOpXvGRM7iD4wxQjNacMul/view?usp=drive_link)
 
+## Resultados de las pruebas
+
+En todas las pruebas de recorrido en los dispositivos empleados, hubo un error en el Fragment de Detalle de Coleccionista al oprimir sobre los últimos coleccionistas que han sido cargados en el backend de la aplicación. Esto debido a que la data cargada no hace match con los primeros coleccionistas cargados.
 
 
 
