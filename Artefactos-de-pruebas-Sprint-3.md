@@ -75,5 +75,10 @@ Nexus 6P | 27 | Portrait
 Medium Phone 7 inches (ARM) | 34 | Portrait
 Medium Tablet 10 inches | 34 | Portrait
 
+## Objetivo:
+Identificar errores en los flujos de navegación de la aplicación
+
+
+
 
 
