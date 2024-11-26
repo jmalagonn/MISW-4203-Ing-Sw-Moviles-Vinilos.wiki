@@ -62,4 +62,18 @@ Al correr las pruebas se evidencia su correcta ejecución, a continuación, las 
 ![image](https://github.com/user-attachments/assets/8bf36e91-81f2-4302-b4fe-754cbbbf6b10)
 
 # Pruebas de reconocimiento en Firebase TestLab
+Se realizaron pruebas de reconocimiento con la plataforma de Google Firebase en cinco dispositivos distintos.
+
+- Fecha: 23/11/2024
+- Dispositivos utilizados
+
+Dispositivo | API | Orientación
+-- | -- | --
+Pixel 5 | 30 | Portrait
+Medium Phone 6.4 inches (ARM) | 34 | Portrait
+Nexus 6P | 27 | Portrait
+Medium Phone 7 inches (ARM) | 34 | Portrait
+Medium Tablet 10 inches | 34 | Portrait
+
+
 
