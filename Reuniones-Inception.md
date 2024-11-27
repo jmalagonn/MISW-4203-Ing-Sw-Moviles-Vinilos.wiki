@@ -16,3 +16,6 @@
 * [Video Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/mg_sanchezb1_uniandes_edu_co/EcseZFq76s5Bh4qBcNHDtfwBgAn2TCM6EdIQ6ac-Ir8pNQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Qx55IJ)
 
 * [Video Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/mg_sanchezb1_uniandes_edu_co/EVIyql8oXLhOqsxr_xJZ0dMBkYGGwLneIoI3FC1or4KOdA?e=3CBa1M)
+
+* [Video Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/mg_sanchezb1_uniandes_edu_co/EUwcf04V4qJAqMi1fqhIITABGLRRAmmIcndjFhca-iQ82Q?e=Eq937e
+)
