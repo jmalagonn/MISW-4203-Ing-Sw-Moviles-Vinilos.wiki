@@ -81,8 +81,16 @@ matrix-66ft51u1wf9ya | Medium Tablet 10 inches | 34 | Portrait | Error | [Video]
 
 ## Resultados de las pruebas
 
-En todas las pruebas de recorrido en los dispositivos empleados, hubo un error en el Fragment de Detalle de Coleccionista al oprimir sobre los últimos coleccionistas que han sido cargados en el backend de la aplicación. Esto debido a que la data cargada no hace match con los primeros coleccionistas cargados.
+En todas las pruebas de recorrido en los dispositivos empleados, hubo un error en el Fragment de Detalle de Coleccionista al oprimir sobre los últimos coleccionistas que han sido cargados en el backend de la aplicación. Esto debido a que la data cargada no hace match con los primeros coleccionistas cargados. 
 
+
+![Screenshot 2024-11-26 at 6 39 49 PM](https://github.com/user-attachments/assets/2136afcb-9af7-46ed-af15-dcf955db41ff)
+
+
+Se procede a dar solución al issue haciendo una validación extra en el archivo CollectorDetailFragment.kt en la línea 56 del collectorAvatar
+
+ 
+<img width="1042" alt="Screenshot 2024-11-26 at 7 33 44 PM" src="https://github.com/user-attachments/assets/7688c636-f275-4f68-863e-93dc8a344006">
 
 
 
