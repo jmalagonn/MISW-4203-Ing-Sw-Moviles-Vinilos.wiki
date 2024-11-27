@@ -1,4 +1,4 @@
-## Vista de login
+# Vista de login
 
 | ID   | Pantallazo   | Descripción    |
 |------|--------------|--------------|
