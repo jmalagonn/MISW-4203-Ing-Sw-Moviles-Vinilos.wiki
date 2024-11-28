@@ -5,8 +5,8 @@ Se llevó a cabo la instalación de la aplicación "Pruebas de accesibilidad", c
 
 | Vista              | Captura      | Reporte      |
 |--------------------|--------------|--------------|
-| Login              | <img src="https://github.com/user-attachments/assets/a6eacc7f-5d2d-42ac-86bc-4df98020cdd2" alt="image" width="270" /> | [Ver resultados](./resultados-login) |
-| Listado Album      | <img src="https://github.com/user-attachments/assets/31630043-4e43-4142-87b4-a080bba2362b" alt="image" width="270" /> | [Ver resultados](./Resultados-Album) |
+| Login              | <img src="https://github.com/user-attachments/assets/a6eacc7f-5d2d-42ac-86bc-4df98020cdd2" alt="image" width="270" /> | [Ver resultados y cambios](./resultados-login) |
+| Listado Album      | <img src="https://github.com/user-attachments/assets/31630043-4e43-4142-87b4-a080bba2362b" alt="image" width="270" /> | [Ver resultados y cambios](./Resultados-Album) |
 | Crear album        |              | [Ver resultados y cambios](./Resultados-create-album) |
 | Detalle album      |              | [Ver resultados y cambios](./Resultados-album-detail) |
 | agregar track      |              | [Ver resultados y cambios](./Resultados-create-track) |
