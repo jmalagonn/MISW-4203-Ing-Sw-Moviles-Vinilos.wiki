@@ -12,7 +12,7 @@ Se llevó a cabo la instalación de la aplicación "Pruebas de accesibilidad", c
 | Agregar track      |  <img src="https://github.com/user-attachments/assets/7d7b0271-234b-40fa-bd84-e45d822d1715" alt="image" width="250" /> | [Ver resultados y cambios](./Resultados-create-track) |
 | Listado de artistas| <img src="https://github.com/user-attachments/assets/9ff43e7a-824d-49d8-a234-9687139a65fd" alt="image" width="250" /> | [Ver resultados y cambios](./Resultados-artist) |
 | Detalle artista    |              | [Ver resultados y cambios](./Resultados-artist-detail) |
-| Listado de coleccionista|         | [Ver resultados y cambios](./Resultados-collector) |
+| Listado de coleccionista| <img src="https://github.com/user-attachments/assets/fa0104cc-1954-45eb-ba6e-4d94d8941a4b" alt="image" width="250" /> | [Ver resultados y cambios](./Resultados-collector) |
 | Detalle coleccionista   |         | [Ver resultados y cambios](./Resultados-collector-detail) |
 
 
