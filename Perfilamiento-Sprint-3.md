@@ -6,10 +6,24 @@
 *
 
 ### Herramienta:
-*
+* Android Studio Profiler
+![image](https://github.com/user-attachments/assets/696cad2c-9e2e-42b1-9518-5c02da9959e0)
+
 
 ### Resultados:
+* CPU Máximo: 
+
+![image](https://github.com/user-attachments/assets/df0170cb-7637-4e82-ab89-5741260b6e2b)
+
+* Memoria Máxima: 
+![image](https://github.com/user-attachments/assets/d777ef28-fd26-44ef-95a5-bac51895c658)
+
+* Uso de Memoria:
+![image](https://github.com/user-attachments/assets/08bd7795-a202-4308-bdf4-8e34a4db03f7)
+![image](https://github.com/user-attachments/assets/15dcce00-0ca0-427b-b94d-5c56b7bef49e)
+
 *
+![image](https://github.com/user-attachments/assets/a11a360c-b49d-46c5-b5f3-3aec88ce1acb)
 
 # Perfilamiento Final
 ### Escenario:
