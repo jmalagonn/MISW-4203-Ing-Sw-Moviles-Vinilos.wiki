@@ -21,3 +21,18 @@
 **Después:**
 
 ![image](https://github.com/user-attachments/assets/61c6e7a5-a625-4418-927e-691dcb155abe)
+
+* En algunas regiones del mundo el contenido de texto se muestra de derecha a izquierda, para garantizar que la información se pueda mostrar correctamente en estas regiones se recomienda usar 'start' en vez de 'left' en algunas propiedades. 
+
+**Antes:**
+
+![image](https://github.com/user-attachments/assets/e4c20ea9-83fa-4cfc-959a-d2e620714ed3)
+
+![image](https://github.com/user-attachments/assets/e0c8ce3b-b542-4e81-8e3c-7f0bd7b5c771)
+
+**Después:**
+
+![image](https://github.com/user-attachments/assets/2d547c84-3727-41ca-bacb-b741df5e61dd)
+
+![image](https://github.com/user-attachments/assets/0f6dcb66-1003-4164-950d-8150975050ad)
+
