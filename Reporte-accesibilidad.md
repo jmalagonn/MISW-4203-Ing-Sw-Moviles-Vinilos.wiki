@@ -7,13 +7,13 @@ Se llevó a cabo la instalación de la aplicación "Pruebas de accesibilidad", c
 |--------------------|--------------|--------------|
 | Login              | <img src="https://github.com/user-attachments/assets/a6eacc7f-5d2d-42ac-86bc-4df98020cdd2" alt="image" width="270" /> | [Ver resultados](./resultados-login) |
 | Listado Album      | <img src="https://github.com/user-attachments/assets/31630043-4e43-4142-87b4-a080bba2362b" alt="image" width="270" /> | [Ver resultados](./Resultados-Album) |
-| Crear album        |              | [Ver resultados](./Resultados-create-album) |
-| Detalle album      |              | [Ver resultados](./Resultados-album-detail) |
-| agregar track      |              | [Ver resultados](./Resultados-create-track) |
-| Listado de artistas|              | [Ver resultados](./Resultados-artist) |
-| Detalle artista    |              | [Ver resultados](./Resultados-artist-detail) |
-| Listado de coleccionista|         | [Ver resultados](./Resultados-collector) |
-| Detalle coleccionista   |         | [Ver resultados](./Resultados-collector-detail) |
+| Crear album        |              | [Ver resultados y cambios](./Resultados-create-album) |
+| Detalle album      |              | [Ver resultados y cambios](./Resultados-album-detail) |
+| agregar track      |              | [Ver resultados y cambios](./Resultados-create-track) |
+| Listado de artistas|              | [Ver resultados y cambios](./Resultados-artist) |
+| Detalle artista    |              | [Ver resultados y cambios](./Resultados-artist-detail) |
+| Listado de coleccionista|         | [Ver resultados y cambios](./Resultados-collector) |
+| Detalle coleccionista   |         | [Ver resultados y cambios](./Resultados-collector-detail) |
 
 
 ## Talkback
