@@ -9,11 +9,12 @@ Se llevó a cabo la instalación de la aplicación "Pruebas de accesibilidad", c
 | Listado Album      | <img src="https://github.com/user-attachments/assets/31630043-4e43-4142-87b4-a080bba2362b" alt="image" width="250" /> | [Ver resultados y cambios](./Resultados-Album) |
 | Crear album        | <img src="https://github.com/user-attachments/assets/a1bf7c78-5fc8-4141-96ff-7c18e9b4c0ea" alt="image" width="250" /> | [Ver resultados y cambios](./Resultados-create-album) |
 | Detalle album      |  <img src="https://github.com/user-attachments/assets/2711e52f-2411-4b64-8ad3-9a67eef0a19d" alt="image" width="250" /> | [Ver resultados y cambios](./Resultados-album-detail) |
-| agregar track      |              | [Ver resultados y cambios](./Resultados-create-track) |
+| Agregar track      |  <img src="https://github.com/user-attachments/assets/7d7b0271-234b-40fa-bd84-e45d822d1715" alt="image" width="250" /> | [Ver resultados y cambios](./Resultados-create-track) |
 | Listado de artistas|              | [Ver resultados y cambios](./Resultados-artist) |
 | Detalle artista    |              | [Ver resultados y cambios](./Resultados-artist-detail) |
 | Listado de coleccionista|         | [Ver resultados y cambios](./Resultados-collector) |
 | Detalle coleccionista   |         | [Ver resultados y cambios](./Resultados-collector-detail) |
+
 
 
 ## Talkback
