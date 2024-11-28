@@ -6,7 +6,7 @@
     *  Permiten la ejecución de múltiples tareas asíncronamente sin comprometer en gran medida el rendimiento o hilo principal de la aplicación.
     *  Código más sencillo de leer dado que se evita el uso de callbacks
 
-En este caso se modifico la funcion del NetworkAdapter para la funcion de Crear álbumes
+En este caso se modificó la función del NetworkAdapter para la función de Crear álbumes
 
 **Antes:**
 
@@ -16,6 +16,16 @@ En este caso se modifico la funcion del NetworkAdapter para la funcion de Crear 
 
 ![image](https://github.com/user-attachments/assets/aaa8f6bd-1b4e-4eaa-8576-93001cc4dce1)
 
+También se transformó la función para agregar un Track a un Álbum 
+
+**Antes:**
+
+![image](https://github.com/user-attachments/assets/2a6c03fb-e68f-4012-9255-e0dfb476a1cf)
+
+
+**Después:** 
+
+![image](https://github.com/user-attachments/assets/b2e9c9e2-9b40-4cd0-bcda-e3926ea0f4ba)
 
 
 ## Rendimiento
