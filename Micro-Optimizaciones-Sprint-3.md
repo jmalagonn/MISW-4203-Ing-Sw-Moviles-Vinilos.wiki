@@ -1,3 +1,23 @@
+## Corutinas
+* Con el uso de Corutinas en kotlin se logran varias mejoras, algunas de ellas son: 
+
+    *  Evitar bloqueos en el hilo principal y errores de tipo ANR
+    *  Se pueden cancelar tareas en progreso cuando ya no son necesarias y liberando recursos.
+    *  Permiten la ejecución de múltiples tareas asíncronamente sin comprometer en gran medida el rendimiento o hilo principal de la aplicación.
+    *  Código más sencillo de leer dado que se evita el uso de callbacks
+
+En este caso se modifico la funcion del NetworkAdapter para la funcion de Crear álbumes
+
+**Antes:**
+
+![image](https://github.com/user-attachments/assets/ead78ad1-3bdd-47bb-aedc-d73c2bf4f238)
+
+**Después:** 
+
+![image](https://github.com/user-attachments/assets/aaa8f6bd-1b4e-4eaa-8576-93001cc4dce1)
+
+
+
 ## Rendimiento
 * Se encontraron zonas que se pintaban más de una vez, esto afecta el rendimiento dado que la aplicación debe cambiar pixeles más de una vez para un mismo propósito. En este caso el fondo ya se pintaba desde el tema configurado y no hacía falta declararlo en los layouts de los fragmentos. 
 
