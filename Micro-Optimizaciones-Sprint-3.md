@@ -11,6 +11,11 @@
 
 ![image](https://github.com/user-attachments/assets/88ee9b23-c4bf-4bad-99c4-b8a2c832a8df)
 
+* Se eliminan recursos que no son utilizados, en este caso Strings values
+
+![image](https://github.com/user-attachments/assets/6e9e8081-dfe9-4107-b651-112a15581cdb)
+
+
 ## Internacionalización
 * Como buena práctica y para facilidad de manejar varios idiomas en el código se recomienda almacenar las cadenas de texto en Strings.xml.
 
