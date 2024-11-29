@@ -1,3 +1,21 @@
+## Talkback
+Se realizan ajustes dentro de los ficheros XML para incluir al etiqueta "contentDescription", la cual contiene el texto que sera leido por el talkback, para algunos casos se detallan bien los hint que tambien realizan la funcionalidad de lectura de texto con el talkback. en la tabla acontinuación se dejara evidencia de algunos ejemplos de los cambios realizados sobre el desarrollo para albumnes que se replica al resto de fragments.
+
+### [Video de demostración de TalkBack]()
+<br/>
+
+| XML           | Cambios        | |
+|--------------------|-------------|-------------|
+| album_item.xml | <img src="https://github.com/user-attachments/assets/fa0aca7b-7143-489e-bb7d-bd01dc1dc34a" alt="image" width="270" /> | <img src="https://github.com/user-attachments/assets/b4cf0c05-14a5-4fa1-b59f-e3fe253f33bb" alt="image" width="250" /> |
+| fragment_album.xml | <img src="https://github.com/user-attachments/assets/3d7e60b7-8cdb-4ae8-872a-126d68bb8ece" alt="image" width="270" /> | <img src="https://github.com/user-attachments/assets/950eeb01-78dc-446c-854a-698505523810" alt="image" width="250" /> | 
+
+![image]()
+
+
+<img src="" alt="image" width="250" />
+<img src="" alt="image" width="250" />
+<img src="" alt="image" width="250" />
+
 # Accesibilidad
 
 ## Aplicación pruebas de accesibilidad 
@@ -15,5 +33,3 @@ Se llevó a cabo la instalación de la aplicación "Pruebas de accesibilidad", c
 | Listado de coleccionista| <img src="https://github.com/user-attachments/assets/fa0104cc-1954-45eb-ba6e-4d94d8941a4b" alt="image" width="250" /> | [Ver resultados y cambios](./Resultados-collector) |
 | Detalle coleccionista   | <img src="https://github.com/user-attachments/assets/5a3659a0-523e-461a-9b8e-ca056487c5fc" alt="image" width="250" /> | [Ver resultados y cambios](./Resultados-collector-detail) |
 
-
-## Talkback
