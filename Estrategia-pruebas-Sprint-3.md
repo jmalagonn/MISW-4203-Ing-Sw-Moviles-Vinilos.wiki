@@ -103,12 +103,8 @@ Con respecto al Sprint 1, en el cual se trabajarán las historias de usuario HU0
 |[HU06](HU06)|Prueba de verificación y validación manual en la cual se evidencia que al acceder a la sección de coleccionistas y luego a un coleccionista en específico, el detalle del mismo se muestra en le pantalla|1
 ||Implementación de los escenarios necesarios para la verificación y validación automatizada por medio de Esperesso, además incluyendo cada uno de los criterios de aceptación definidos en la HU|2
 ||Validación de resultados y, de ser necesario se corregirán los casos fallidos para garantizar la completitud de la HU|1
-|[HU07](HU07)||1
-|||2
-|||1
-|[HU08](HU08)||1
-|||2
-|||1
+|[HU07](HU07)|Prueba de verificación y validación manual en la cual se evidencia que al ingresar la información relacionada al artista, este puede ser creado exitosamente|1
+|[HU08](HU08)|Prueba de verificación y validación manual en la cual se evidencia un track puede ser asociado a un album desde la vista de detalle de este|1
 
 ## Linea de tiempo Sprint 1
 
@@ -134,5 +130,5 @@ En el siguiente link se encontrará la matriz de pruebas manuales y las evidenci
 ||Para las pruebas E2E, de igual forma las aserciones realizadas en la implementación de la prueba para validar y verificar el flujo que se debe seguir para listar los coleccionistas fueron exitosas|
 |[HU06](HU06)|En cuanto a las pruebas manuales, se logró obtener el detalle del coleccionista, la información en este caso no proviene directamente del API Rest, sino que se tiene de la lista ya obtenida en la vista anterior, de igual forma se considera esta como una prueba exitosa|
 ||Para las pruebas E2E, aunque hubo una dependencia con el módulo desarrollado en la HU05, de igual forma el acceso a la información se logró como se esperaba, el resultado también se considera exitoso|
-|[HU07](HU07)||
-|[HU08](HU08)||
+|[HU07](HU07)|La implementación de la HU se realizó de manera exitosa, los resultados de las pruebas realizadas a la HU tambien funcionaron satisfacoriamente, la creación de un album se puede realizar adecuadamente desde la vista de albumes|
+|[HU08](HU08)|La implementación de la HU se realizó de manera exitosa, los resultados de las pruebas realizadas a la HU tambien funcionaron satisfacoriamente, se corroboró que un track puede ser asociado a un album|
