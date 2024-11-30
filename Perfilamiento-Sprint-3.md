@@ -54,4 +54,7 @@ En total se están usando 220.786 espacios de memoria
 
 
 # Conclusiones
-*
+* A pesar de que se adicionaron nuevas funcionalidades en este Sprint 3 el uso de máximo CPU se mantiene sobre los mismos valores aproximadamente (>33%) lo cual da a indicar que la aplicación se mantiene estable y las nuevas funcionalidades no comprometen el rendimiento. 
+* Después de las micro optimizaciones aplicadas al código se puede evidenciar una mejora en el porcentaje de CPU Utilizado, en el perfilamiento inicial se obtuvo un pico de 30,9% de utilización y en el perfilamiento final un pico de utilización del 26,1% lo cual indica que las optimizaciones realizadas tuvieron un impacto positivo en la gestión de la CPU.
+* Se observa un incremento en el uso de la memoria total respecto al Sprint pasado, esto es coherente dado que se está usando el backend proporcionado por el curso y demás grupos han añadido nuevos álbumes, tracks, artistas, etc.
+* Se evidencia una leve mejora en el consumo total de memoria de la aplicación, en el perfilamiento inicial se utilizaban 306 MB y en el perfilamiento final un 277,2 MB, no es una mejora notable dado que la aplicación es pequeña, pero en aplicaciones de mayor tamaño y con más funcionalidades estas optimizaciones pueden tener un impacto mucho más grande.
