@@ -9,13 +9,9 @@ Se realizaron ajustes en los archivos XML para incluir la etiqueta "contentDescr
 |--------------------|-------------|-------------|
 | album_item.xml | <img src="https://github.com/user-attachments/assets/fa0aca7b-7143-489e-bb7d-bd01dc1dc34a" alt="image" width="270" /> | <img src="https://github.com/user-attachments/assets/b4cf0c05-14a5-4fa1-b59f-e3fe253f33bb" alt="image" width="250" /> |
 | fragment_album.xml | <img src="https://github.com/user-attachments/assets/3d7e60b7-8cdb-4ae8-872a-126d68bb8ece" alt="image" width="270" /> | <img src="https://github.com/user-attachments/assets/950eeb01-78dc-446c-854a-698505523810" alt="image" width="250" /> | 
+| fragment_album_detail.xml | <img src="https://github.com/user-attachments/assets/c7d9ac63-2d0f-4696-9df7-c292b57c84d0" alt="image" width="250" /> | <img src="https://github.com/user-attachments/assets/950eeb01-78dc-446c-854a-698505523810" alt="image" width="250" /> | 
 
-![image]()
 
-
-<img src="" alt="image" width="250" />
-<img src="" alt="image" width="250" />
-<img src="" alt="image" width="250" />
 
 # Accesibilidad
 
