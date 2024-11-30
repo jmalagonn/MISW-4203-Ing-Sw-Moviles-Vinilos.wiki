@@ -11,7 +11,7 @@ En el presente proyecto se presenta una aplicación móvil para dispositivos And
 - Volley
 
 # Patrones de arquitectura
-Para el desarrollo de la aplicación se utilizará el patrón de diseño **MVVM **con el cual es posible desacoplar los distintos módulos de la aplicación de acuerdo con su responsabilidad específica. De esta dorma se puede obtener la logica de negocio, la lógica de presentación y la interfaz de usuario separadas, esto favorece atributos como la mantenibilidad, la escalabilidad y pruebas en la aplicación. A grandes rasgoz, los componentes implementados con el patrón de diseño de arquitectura MVVM son:
+Para el desarrollo de la aplicación se utilizará el patrón de diseño **MVVM** con el cual es posible desacoplar los distintos módulos de la aplicación de acuerdo con su responsabilidad específica. De esta dorma se puede obtener la logica de negocio, la lógica de presentación y la interfaz de usuario separadas, esto favorece atributos como la mantenibilidad, la escalabilidad y pruebas en la aplicación. A grandes rasgoz, los componentes implementados con el patrón de diseño de arquitectura MVVM son:
 - **Modelo**: tambien llamado capa de datos, es el eesponsable de manejar la lógica de negocio y la fuente de datos en la aplicación.
 - **Vista**: capa de presentación, es responsable de mostrar al usuario la aplicación en sí junto con los datos ya previamente tratados, además también captura las interacciones que este realiza.
 - **VistaModelo**: capa intermedia, es el encargado de realizar la conexión entre vista y modelo, gestiona el estado de la vista de acuerdo con la lógica realizada en la capa modelo.
