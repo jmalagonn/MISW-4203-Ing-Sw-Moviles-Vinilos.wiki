@@ -2,7 +2,7 @@
 
 Se realizaron ajustes en los archivos XML para incluir la etiqueta "contentDescription", que contiene el texto que será leído por TalkBack. En algunos casos, se detallaron cuidadosamente los "hint", que también cumplen con la función de lectura de texto mediante TalkBack. En la tabla a continuación, se presentan ejemplos de los cambios implementados en el desarrollo para álbumes, los cuales se replican al resto de los fragmentos. 
 
-### [Video de demostración de TalkBack]()
+### [Video de demostración de TalkBack](https://uniandes-my.sharepoint.com/:v:/g/personal/mg_sanchezb1_uniandes_edu_co/ES5najENODNJniupjVBH9nkBRrd8oiHVGduBc5ItS40Xkw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8TdrXm)
 <br/>
 
 | XML           | Cambios        | |
