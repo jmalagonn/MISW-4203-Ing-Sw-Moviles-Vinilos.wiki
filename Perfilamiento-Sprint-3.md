@@ -1,6 +1,6 @@
 # Perfilamiento Inicial
 ### Escenario:
-*
+* Para revisar el rendimiento de toda la aplicación se capturaron todas las métricas mientras ingresábamos a cada una de las pestañas (Álbumes, Artistas, Coleccionistas) y por último se hacía un registro de un álbum a un artista para capturar el comportamiento de una petición POST.
 
 ### Dispositivo físico:
 *
