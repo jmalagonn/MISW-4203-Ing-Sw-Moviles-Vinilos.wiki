@@ -1,5 +1,6 @@
 ## Talkback
-Se realizan ajustes dentro de los ficheros XML para incluir al etiqueta "contentDescription", la cual contiene el texto que sera leido por el talkback, para algunos casos se detallan bien los hint que tambien realizan la funcionalidad de lectura de texto con el talkback. en la tabla acontinuación se dejara evidencia de algunos ejemplos de los cambios realizados sobre el desarrollo para albumnes que se replica al resto de fragments.
+
+Se realizaron ajustes en los archivos XML para incluir la etiqueta "contentDescription", que contiene el texto que será leído por TalkBack. En algunos casos, se detallaron cuidadosamente los "hint", que también cumplen con la función de lectura de texto mediante TalkBack. En la tabla a continuación, se presentan ejemplos de los cambios implementados en el desarrollo para álbumes, los cuales se replican al resto de los fragmentos. 
 
 ### [Video de demostración de TalkBack]()
 <br/>
