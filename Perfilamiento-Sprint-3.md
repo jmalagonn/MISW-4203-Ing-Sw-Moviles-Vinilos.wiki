@@ -27,6 +27,7 @@
 
 # Perfilamiento Final
 ### Escenario:
+* Mismo escenario que perfilamiento inicial.
 
 ### Dispositivo físico:
 *
