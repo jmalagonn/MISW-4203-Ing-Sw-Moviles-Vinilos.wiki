@@ -15,8 +15,8 @@
 
 ![image](https://github.com/user-attachments/assets/df0170cb-7637-4e82-ab89-5741260b6e2b)
 
-* **Memoria Máxima:** 277,2 MB 
-![image](https://github.com/user-attachments/assets/d777ef28-fd26-44ef-95a5-bac51895c658)
+* **Memoria Máxima:** 306 MB 
+![image](https://github.com/user-attachments/assets/32a4c9d9-61ea-4c95-9f0a-9e31732046a7)
 
 * **Uso de Memoria:** Las clases del proyecto que mas espacios de memoria usan son _Track_ y _Álbum_ lo cual es coherente dado que lo que mas almacena la aplicación son tracks y seguido álbumes.
 ![image](https://github.com/user-attachments/assets/08bd7795-a202-4308-bdf4-8e34a4db03f7)
@@ -38,17 +38,18 @@ En total se están usando 178524 espacios de memoria
 
 
 ### Resultados:
-* CPU Máximo: 
+* CPU Máximo: 26,1 % - Se registró al seleccionar un álbum y mostrar su detalle
 ![image](https://github.com/user-attachments/assets/168d046e-0771-4c26-afbb-59eb7cb7bbb0)
 
-* Memoria Máxima:
-![image](https://github.com/user-attachments/assets/c3cf6138-1563-4ef6-a2e0-09eddb6cdde8)
+* **Memoria Máxima:** 277,2 MB 
+![image](https://github.com/user-attachments/assets/d777ef28-fd26-44ef-95a5-bac51895c658)
 
-* Uso de Memoria:
+* **Uso de Memoria:** Las clases del proyecto que mas espacios de memoria usan son _Track_ y _Álbum_ lo cual es coherente dado que lo que mas almacena la aplicación son tracks y seguido álbumes.
 ![image](https://github.com/user-attachments/assets/1748d5d4-1c5d-44b0-b5e1-852e738ec8df)
+En total se están usando 220.786 espacios de memoria
 ![image](https://github.com/user-attachments/assets/1c027760-3195-4ca3-a6f3-5f5f72dfabe3)
 
-*
+* En el siguiente grafico se observa que la aplicación está usando alrededor de 20.281 espacios de memoria de los cuales se liberan 16.207 gracias a el Garbage Collector
 ![image](https://github.com/user-attachments/assets/6ae2308f-968e-401f-a814-fb5a3b3743e2)
 
 
