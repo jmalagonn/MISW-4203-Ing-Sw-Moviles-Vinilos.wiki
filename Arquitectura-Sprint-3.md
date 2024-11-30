@@ -89,4 +89,4 @@ Algunas de estas librerías son:
 
 # Estrategia de pruebas
 
-La estrategia de pruebas se presenta en el siguiente enlace: [Estrategia de pruebas - sprint 2](Estrategia-pruebas-Sprint-2)
+La estrategia de pruebas se presenta en el siguiente enlace: [Estrategia de pruebas - sprint 3](Estrategia-pruebas-Sprint-3)
