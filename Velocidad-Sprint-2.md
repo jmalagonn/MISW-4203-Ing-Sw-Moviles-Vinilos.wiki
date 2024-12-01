@@ -1,6 +1,6 @@
 # Velocidad del Equipo Sprint 2
 ### Burndown Chart
-![image](https://github.com/user-attachments/assets/5c95e4ba-1427-4621-9a7c-ed3d33c4675e)
+![image](https://github.com/user-attachments/assets/ff0f331b-8094-4921-964d-871952eff9bf)
 
 
 **REFLEXIÓN:**
