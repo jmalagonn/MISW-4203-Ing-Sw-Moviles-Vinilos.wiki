@@ -17,20 +17,12 @@ matrix-1lq4qwetpa1zk | Nexus 6P | 27 | Portrait | Error | [Video](https://drive.
 matrix-1lq4qwetpa1zk | Galaxy A10, físico | 29 | Portrait | Correcto | [Video](https://drive.google.com/file/d/18Opgg3Azlcvjdm8Wtuwz9HB3fBkJoMAT/view?usp=sharing) | [Gráfico rastreo](https://drive.google.com/file/d/1WHMwWDMFrNGOpXvGRM7iD4wxQjNacMul/view?usp=drive_link)
 matrix-1lq4qwetpa1zk | Medium Phone, 6.4in/16cm (Arm) | 34 | Portrait | Correcto | [Video](https://drive.google.com/file/d/16fOH7OWx-GXlZ7ZwMTpj_i_LVl5PVeaV/view?usp=sharing) | [Gráfico rastreo](https://drive.google.com/file/d/1OJBuD76pUBJVvwtbPYXQpBg2lFLqRiZ7/view?usp=sharing)
 
-
-
 ## Resultados de las pruebas
 
-En todas las pruebas de recorrido en los dispositivos empleados, hubo un error en el Fragment de Detalle de Coleccionista al oprimir sobre los últimos coleccionistas que han sido cargados en el backend de la aplicación. Esto debido a que la data cargada no hace match con los primeros coleccionistas cargados. 
+Las pruebas corrieron perfectamente en cinco de los seis dispositivos; el único que tuvo problemas fue el Nexus 6P debido a un error de dibujado del bitmap de una imagen que no pudo soportar el dispositivo.
 
 
-![Screenshot 2024-11-26 at 6 39 49 PM](https://github.com/user-attachments/assets/2136afcb-9af7-46ed-af15-dcf955db41ff)
-
-
-Se procede a dar solución al issue haciendo una validación extra en el archivo CollectorDetailFragment.kt en la línea 56 del collectorAvatar
-
- 
-<img width="1042" alt="Screenshot 2024-11-26 at 7 33 44 PM" src="https://github.com/user-attachments/assets/7688c636-f275-4f68-863e-93dc8a344006">
+![Screenshot 2024-12-01 at 8 06 54 PM](https://github.com/user-attachments/assets/617c003f-86d6-452d-a5de-5cb74f35217d)
 
 
 # Pruebas de reconocimiento en Firebase TestLab - Semana 7
@@ -51,12 +43,21 @@ matrix-66ft51u1wf9ya | Nexus 6P | 27 | Portrait | Error | [Video](https://drive.
 matrix-66ft51u1wf9ya | Medium Phone 7 inches (ARM) | 34 | Portrait | Error | [Video](https://drive.google.com/file/d/19TBFOJoyKgl6xYYJPHgVrIZjMmG7hc02/view?usp=drive_link) | [Gráfico rastreo](https://drive.google.com/file/d/1ZfIJb5TndL8K_tKlKZTpedZC2_mYY1Sj/view?usp=drive_link)
 matrix-66ft51u1wf9ya | Medium Tablet 10 inches | 34 | Portrait | Error | [Video](https://drive.google.com/file/d/1y0mHBeyzBp2c5H9l8_MihSMhiD5d0VVE/view?usp=sharing) | [Gráfico rastreo](https://drive.google.com/file/d/1WHMwWDMFrNGOpXvGRM7iD4wxQjNacMul/view?usp=drive_link)
 
+
 ## Resultados de las pruebas
 
-Las pruebas corrieron perfectamente en cinco de los seis dispositivos; el único que tuvo problemas fue el Nexus 6P debido a un error de dibujado del bitmap de una imagen que no pudo soportar el dispositivo.
+En todas las pruebas de recorrido en los dispositivos empleados, hubo un error en el Fragment de Detalle de Coleccionista al oprimir sobre los últimos coleccionistas que han sido cargados en el backend de la aplicación. Esto debido a que la data cargada no hace match con los primeros coleccionistas cargados. 
 
 
-![Screenshot 2024-12-01 at 8 06 54 PM](https://github.com/user-attachments/assets/617c003f-86d6-452d-a5de-5cb74f35217d)
+![Screenshot 2024-11-26 at 6 39 49 PM](https://github.com/user-attachments/assets/2136afcb-9af7-46ed-af15-dcf955db41ff)
+
+
+Se procede a dar solución al issue haciendo una validación extra en el archivo CollectorDetailFragment.kt en la línea 56 del collectorAvatar
+
+ 
+<img width="1042" alt="Screenshot 2024-11-26 at 7 33 44 PM" src="https://github.com/user-attachments/assets/7688c636-f275-4f68-863e-93dc8a344006">
+
+
 
 
 
