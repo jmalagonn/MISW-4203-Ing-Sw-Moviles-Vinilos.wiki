@@ -36,6 +36,7 @@
 * [Arquitectura - Sprint 3](Arquitectura-Sprint-3)
 * [Estrategia de pruebas - Sprint 3](Estrategia-pruebas-Sprint-3)
 * [Resultados de Pruebas - Sprint 3](Artefactos-de-pruebas-Sprint-3)
+* [Resultados de Pruebas de reconocimiento - Sprint 3](Resultados-Pruebas-de-Reconocimiento-‐-Sprint-3)
 * [Reporte de accesibilidad](Reporte-accesibilidad)
 * [Micro optimizaciones](Micro-Optimizaciones-Sprint-3)
 * [Perfilamiento](Perfilamiento-Sprint-3)
