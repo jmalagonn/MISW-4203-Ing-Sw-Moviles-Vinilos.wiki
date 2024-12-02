@@ -1,5 +1,5 @@
 # Pruebas de reconocimiento en Firebase TestLab - Semana 8
-Se realizaron pruebas de reconocimiento con la plataforma de Google Firebase en cinco dispositivos distintos.
+Se realizaron pruebas de reconocimiento con la plataforma de Google Firebase en seis dispositivos distintos, siendo dos de ellos dispositivos físicos.
 
 - Fecha: 01/12/2024
 - Tipo de prueba: Robo
